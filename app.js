@@ -29,7 +29,7 @@ const SENTENCES={"butterfly":"A colorful _____ is flying over the flowers.","squ
 const TASKS=['en-pl','pl-en','missing','order','image-en','en-image','listen','sentence'];
 
 const ADVANCED_TYPES=['type-en','sentence-order','spot-typo'];
-function normalizeEnglish(s){return String(s||'').normalize('NFKC').trim().toLocaleLowerCase('en').replace(/\s+/g,' ').replace(/[.!?]+$/,'')}
+function normalizeEnglish(s){return String(s||'').normalize('NFKC').trim().toLocaleLowerCase('en').replace(/\s+/g,' ').replace(/\s+([.,!?])/g,'$1').replace(/[.!?]+$/,'')}
 function sentenceFor(w){const s=SENTENCES[w.en];if(!s||!/_{3,}/.test(s))return null;return s.replace(/_{3,}/,w.en)}
 function makeTypo(word){if(!/^[a-z]{4,}$/i.test(word))return null;const p=word.toLowerCase();for(let i=1;i<p.length-1;i++){if(p[i]!==p[i+1])return p.slice(0,i)+p[i+1]+p[i]+p.slice(i+2)}return null}
 function makeAdvancedQuestion(w,type){
@@ -45,7 +45,7 @@ function assignAdvancedQuestions(words,grade,stage,difficulty){
  const eligible=shuffle(words.map((w,i)=>({w,i})));
  const picked=new Set();
  const choose=(type,count)=>{for(const {w,i} of eligible){if(count<=0)break;if(picked.has(i))continue;const q=makeAdvancedQuestion(w,type);if(q){questions[i]=q;picked.add(i);count--}}};
- choose('sentence-order',quota.sentence);choose('spot-typo',quota.typo);choose('type-en',quota.typed);
+ choose('spot-typo',quota.typo);choose('sentence-order',quota.sentence);choose('type-en',quota.typed);
  return questions;
 }
 const STAGES=[{title:'Odkrywca',min:18,first:0,icon:'🌱'},{title:'Ekspert',min:21,first:0,icon:'🎯'},{title:'Mistrz Krainy',min:22,first:18,icon:'👑'},{title:'Wielki Sprawdzian',min:22,first:18,icon:'🏆'}];
