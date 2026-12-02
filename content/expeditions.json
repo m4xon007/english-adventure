@@ -1,0 +1,31 @@
+[
+  {
+    "id": "friends",
+    "title": "Zaginieni Przyjaciele",
+    "subtitle": "Wyprawa I",
+    "emoji": "🌈",
+    "description": "Ocal bohaterów dziesięciu magicznych krain!",
+    "worldIds": [
+      "forest",
+      "food",
+      "school",
+      "home",
+      "sports",
+      "weather",
+      "city",
+      "space",
+      "dragon",
+      "castle"
+    ],
+    "status": "available"
+  },
+  {
+    "id": "kingdom",
+    "title": "Tajemnica Zaginionego Królestwa",
+    "subtitle": "Wyprawa II",
+    "emoji": "🏝️",
+    "description": "Nowe krainy, więcej słów i trudniejsze zadania. Już wkrótce!",
+    "worldIds": [],
+    "status": "coming_soon"
+  }
+]
