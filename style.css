@@ -31,3 +31,6 @@
 
 /* v1.8.0 – grammar questions reuse existing exercise controls */
 .typed-answer input{width:100%;max-width:100%}
+
+/* v1.9.0: learning dashboard */
+.skill-dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:13px;margin:15px 0}.skill-card{background:#fffaf4;border:2px solid #e8defc;border-radius:17px;padding:14px}.skill-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;font-size:13px}.skill-heading span{white-space:nowrap;color:#66529a;font-weight:800}.skill-card .progress{margin:12px 0 6px}.skill-card small{color:#655b7d}.review-callout{padding:18px;border:2px dashed #b6a1e7;border-radius:20px;margin:18px 0;background:#f7f3ff}.review-callout p{margin:7px 0 14px}
