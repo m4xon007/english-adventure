@@ -118,5 +118,41 @@
     },
     "stages": 4,
     "recapQuestions": 5
+  },
+  {
+    "id": "underwater",
+    "name": "Podwodne Królestwo",
+    "emoji": "🌊",
+    "desc": "Oceany i morskie stworzenia",
+    "hero": {
+      "emoji": "🧜‍♀️",
+      "name": "Syrenka Koralina"
+    },
+    "stages": 4,
+    "recapQuestions": 10
+  },
+  {
+    "id": "pirates",
+    "name": "Wyspa Piratów",
+    "emoji": "🏴‍☠️",
+    "desc": "Pirackie skarby i przygody na morzu",
+    "hero": {
+      "emoji": "🦜",
+      "name": "Papuga Piko"
+    },
+    "stages": 4,
+    "recapQuestions": 10
+  },
+  {
+    "id": "volcano",
+    "name": "Wulkaniczna Dżungla",
+    "emoji": "🌋",
+    "desc": "Wulkany, tropiki i przygody ratunkowe",
+    "hero": {
+      "emoji": "🐒",
+      "name": "Małpka Momo"
+    },
+    "stages": 4,
+    "recapQuestions": 10
   }
 ]
