@@ -3806,5 +3806,1160 @@
     "grade": 3,
     "en": "summit",
     "pl": "szczyt"
+  },
+  {
+    "id": "robots-robot",
+    "world": "robots",
+    "grade": 1,
+    "en": "robot",
+    "pl": "robot"
+  },
+  {
+    "id": "robots-computer",
+    "world": "robots",
+    "grade": 1,
+    "en": "computer",
+    "pl": "komputer"
+  },
+  {
+    "id": "robots-tablet",
+    "world": "robots",
+    "grade": 1,
+    "en": "tablet",
+    "pl": "tablet"
+  },
+  {
+    "id": "robots-phone",
+    "world": "robots",
+    "grade": 1,
+    "en": "phone",
+    "pl": "telefon"
+  },
+  {
+    "id": "robots-screen",
+    "world": "robots",
+    "grade": 1,
+    "en": "screen",
+    "pl": "ekran"
+  },
+  {
+    "id": "robots-button",
+    "world": "robots",
+    "grade": 1,
+    "en": "button",
+    "pl": "przycisk"
+  },
+  {
+    "id": "robots-keyboard",
+    "world": "robots",
+    "grade": 1,
+    "en": "keyboard",
+    "pl": "klawiatura"
+  },
+  {
+    "id": "robots-mouse",
+    "world": "robots",
+    "grade": 1,
+    "en": "mouse",
+    "pl": "mysz komputerowa"
+  },
+  {
+    "id": "robots-camera",
+    "world": "robots",
+    "grade": 1,
+    "en": "camera",
+    "pl": "aparat fotograficzny"
+  },
+  {
+    "id": "robots-photo",
+    "world": "robots",
+    "grade": 1,
+    "en": "photo",
+    "pl": "zdjęcie"
+  },
+  {
+    "id": "robots-video",
+    "world": "robots",
+    "grade": 1,
+    "en": "video",
+    "pl": "film"
+  },
+  {
+    "id": "robots-music",
+    "world": "robots",
+    "grade": 1,
+    "en": "music",
+    "pl": "muzyka"
+  },
+  {
+    "id": "robots-light",
+    "world": "robots",
+    "grade": 1,
+    "en": "light",
+    "pl": "światło"
+  },
+  {
+    "id": "robots-lamp",
+    "world": "robots",
+    "grade": 1,
+    "en": "lamp",
+    "pl": "lampa"
+  },
+  {
+    "id": "robots-battery",
+    "world": "robots",
+    "grade": 1,
+    "en": "battery",
+    "pl": "bateria"
+  },
+  {
+    "id": "robots-clock",
+    "world": "robots",
+    "grade": 1,
+    "en": "clock",
+    "pl": "zegar"
+  },
+  {
+    "id": "robots-door",
+    "world": "robots",
+    "grade": 1,
+    "en": "door",
+    "pl": "drzwi"
+  },
+  {
+    "id": "robots-window",
+    "world": "robots",
+    "grade": 1,
+    "en": "window",
+    "pl": "okno"
+  },
+  {
+    "id": "robots-shop",
+    "world": "robots",
+    "grade": 1,
+    "en": "shop",
+    "pl": "sklep"
+  },
+  {
+    "id": "robots-street",
+    "world": "robots",
+    "grade": 1,
+    "en": "street",
+    "pl": "ulica"
+  },
+  {
+    "id": "robots-traffic",
+    "world": "robots",
+    "grade": 1,
+    "en": "traffic",
+    "pl": "ruch uliczny"
+  },
+  {
+    "id": "robots-car",
+    "world": "robots",
+    "grade": 1,
+    "en": "car",
+    "pl": "samochód"
+  },
+  {
+    "id": "robots-bus",
+    "world": "robots",
+    "grade": 1,
+    "en": "bus",
+    "pl": "autobus"
+  },
+  {
+    "id": "robots-train",
+    "world": "robots",
+    "grade": 1,
+    "en": "train",
+    "pl": "pociąg"
+  },
+  {
+    "id": "robots-bike",
+    "world": "robots",
+    "grade": 1,
+    "en": "bike",
+    "pl": "rower"
+  },
+  {
+    "id": "robots-build",
+    "world": "robots",
+    "grade": 1,
+    "en": "build",
+    "pl": "budować"
+  },
+  {
+    "id": "robots-fix",
+    "world": "robots",
+    "grade": 1,
+    "en": "fix",
+    "pl": "naprawiać"
+  },
+  {
+    "id": "robots-clean",
+    "world": "robots",
+    "grade": 1,
+    "en": "clean",
+    "pl": "sprzątać"
+  },
+  {
+    "id": "robots-open",
+    "world": "robots",
+    "grade": 1,
+    "en": "open",
+    "pl": "otwierać"
+  },
+  {
+    "id": "robots-close",
+    "world": "robots",
+    "grade": 1,
+    "en": "close",
+    "pl": "zamykać"
+  },
+  {
+    "id": "robots-machine",
+    "world": "robots",
+    "grade": 2,
+    "en": "machine",
+    "pl": "maszyna"
+  },
+  {
+    "id": "robots-electric",
+    "world": "robots",
+    "grade": 2,
+    "en": "electric",
+    "pl": "elektryczny"
+  },
+  {
+    "id": "robots-cable",
+    "world": "robots",
+    "grade": 2,
+    "en": "cable",
+    "pl": "kabel"
+  },
+  {
+    "id": "robots-charger",
+    "world": "robots",
+    "grade": 2,
+    "en": "charger",
+    "pl": "ładowarka"
+  },
+  {
+    "id": "robots-headphones",
+    "world": "robots",
+    "grade": 2,
+    "en": "headphones",
+    "pl": "słuchawki"
+  },
+  {
+    "id": "robots-printer",
+    "world": "robots",
+    "grade": 2,
+    "en": "printer",
+    "pl": "drukarka"
+  },
+  {
+    "id": "robots-remote",
+    "world": "robots",
+    "grade": 2,
+    "en": "remote",
+    "pl": "pilot"
+  },
+  {
+    "id": "robots-message",
+    "world": "robots",
+    "grade": 2,
+    "en": "message",
+    "pl": "wiadomość"
+  },
+  {
+    "id": "robots-password",
+    "world": "robots",
+    "grade": 2,
+    "en": "password",
+    "pl": "hasło"
+  },
+  {
+    "id": "robots-signal",
+    "world": "robots",
+    "grade": 2,
+    "en": "signal",
+    "pl": "sygnał"
+  },
+  {
+    "id": "robots-factory",
+    "world": "robots",
+    "grade": 2,
+    "en": "factory",
+    "pl": "fabryka"
+  },
+  {
+    "id": "robots-invent",
+    "world": "robots",
+    "grade": 2,
+    "en": "invent",
+    "pl": "wynajdywać"
+  },
+  {
+    "id": "robots-program",
+    "world": "robots",
+    "grade": 2,
+    "en": "program",
+    "pl": "programować"
+  },
+  {
+    "id": "robots-connect",
+    "world": "robots",
+    "grade": 2,
+    "en": "connect",
+    "pl": "łączyć"
+  },
+  {
+    "id": "robots-switch",
+    "world": "robots",
+    "grade": 2,
+    "en": "switch",
+    "pl": "przełącznik"
+  },
+  {
+    "id": "robots-technology",
+    "world": "robots",
+    "grade": 3,
+    "en": "technology",
+    "pl": "technologia"
+  },
+  {
+    "id": "robots-invention",
+    "world": "robots",
+    "grade": 3,
+    "en": "invention",
+    "pl": "wynalazek"
+  },
+  {
+    "id": "robots-electricity",
+    "world": "robots",
+    "grade": 3,
+    "en": "electricity",
+    "pl": "elektryczność"
+  },
+  {
+    "id": "robots-automatic",
+    "world": "robots",
+    "grade": 3,
+    "en": "automatic",
+    "pl": "automatyczny"
+  },
+  {
+    "id": "robots-engineer",
+    "world": "robots",
+    "grade": 3,
+    "en": "engineer",
+    "pl": "inżynier"
+  },
+  {
+    "id": "robots-sensor",
+    "world": "robots",
+    "grade": 3,
+    "en": "sensor",
+    "pl": "czujnik"
+  },
+  {
+    "id": "robots-instructions",
+    "world": "robots",
+    "grade": 3,
+    "en": "instructions",
+    "pl": "instrukcje"
+  },
+  {
+    "id": "robots-information",
+    "world": "robots",
+    "grade": 3,
+    "en": "information",
+    "pl": "informacja"
+  },
+  {
+    "id": "robots-efficient",
+    "world": "robots",
+    "grade": 3,
+    "en": "efficient",
+    "pl": "wydajny"
+  },
+  {
+    "id": "robots-digital",
+    "world": "robots",
+    "grade": 3,
+    "en": "digital",
+    "pl": "cyfrowy"
+  },
+  {
+    "id": "ice-snow",
+    "world": "ice",
+    "grade": 1,
+    "en": "snow",
+    "pl": "śnieg"
+  },
+  {
+    "id": "ice-ice",
+    "world": "ice",
+    "grade": 1,
+    "en": "ice",
+    "pl": "lód"
+  },
+  {
+    "id": "ice-winter",
+    "world": "ice",
+    "grade": 1,
+    "en": "winter",
+    "pl": "zima"
+  },
+  {
+    "id": "ice-cold",
+    "world": "ice",
+    "grade": 1,
+    "en": "cold",
+    "pl": "zimny"
+  },
+  {
+    "id": "ice-frost",
+    "world": "ice",
+    "grade": 1,
+    "en": "frost",
+    "pl": "mróz"
+  },
+  {
+    "id": "ice-wind",
+    "world": "ice",
+    "grade": 1,
+    "en": "wind",
+    "pl": "wiatr"
+  },
+  {
+    "id": "ice-cloud",
+    "world": "ice",
+    "grade": 1,
+    "en": "cloud",
+    "pl": "chmura"
+  },
+  {
+    "id": "ice-sky",
+    "world": "ice",
+    "grade": 1,
+    "en": "sky",
+    "pl": "niebo"
+  },
+  {
+    "id": "ice-rain",
+    "world": "ice",
+    "grade": 1,
+    "en": "rain",
+    "pl": "deszcz"
+  },
+  {
+    "id": "ice-storm",
+    "world": "ice",
+    "grade": 1,
+    "en": "storm",
+    "pl": "burza"
+  },
+  {
+    "id": "ice-mountain",
+    "world": "ice",
+    "grade": 1,
+    "en": "mountain",
+    "pl": "góra"
+  },
+  {
+    "id": "ice-lake",
+    "world": "ice",
+    "grade": 1,
+    "en": "lake",
+    "pl": "jezioro"
+  },
+  {
+    "id": "ice-river",
+    "world": "ice",
+    "grade": 1,
+    "en": "river",
+    "pl": "rzeka"
+  },
+  {
+    "id": "ice-forest",
+    "world": "ice",
+    "grade": 1,
+    "en": "forest",
+    "pl": "las"
+  },
+  {
+    "id": "ice-tree",
+    "world": "ice",
+    "grade": 1,
+    "en": "tree",
+    "pl": "drzewo"
+  },
+  {
+    "id": "ice-bear",
+    "world": "ice",
+    "grade": 1,
+    "en": "bear",
+    "pl": "niedźwiedź"
+  },
+  {
+    "id": "ice-penguin",
+    "world": "ice",
+    "grade": 1,
+    "en": "penguin",
+    "pl": "pingwin"
+  },
+  {
+    "id": "ice-fox",
+    "world": "ice",
+    "grade": 1,
+    "en": "fox",
+    "pl": "lis"
+  },
+  {
+    "id": "ice-rabbit",
+    "world": "ice",
+    "grade": 1,
+    "en": "rabbit",
+    "pl": "królik"
+  },
+  {
+    "id": "ice-coat",
+    "world": "ice",
+    "grade": 1,
+    "en": "coat",
+    "pl": "płaszcz"
+  },
+  {
+    "id": "ice-jacket",
+    "world": "ice",
+    "grade": 1,
+    "en": "jacket",
+    "pl": "kurtka"
+  },
+  {
+    "id": "ice-hat",
+    "world": "ice",
+    "grade": 1,
+    "en": "hat",
+    "pl": "czapka"
+  },
+  {
+    "id": "ice-scarf",
+    "world": "ice",
+    "grade": 1,
+    "en": "scarf",
+    "pl": "szalik"
+  },
+  {
+    "id": "ice-gloves",
+    "world": "ice",
+    "grade": 1,
+    "en": "gloves",
+    "pl": "rękawiczki"
+  },
+  {
+    "id": "ice-boots",
+    "world": "ice",
+    "grade": 1,
+    "en": "boots",
+    "pl": "buty zimowe"
+  },
+  {
+    "id": "ice-socks",
+    "world": "ice",
+    "grade": 1,
+    "en": "socks",
+    "pl": "skarpetki"
+  },
+  {
+    "id": "ice-sledge",
+    "world": "ice",
+    "grade": 1,
+    "en": "sledge",
+    "pl": "sanki"
+  },
+  {
+    "id": "ice-skate",
+    "world": "ice",
+    "grade": 1,
+    "en": "skate",
+    "pl": "jeździć na łyżwach"
+  },
+  {
+    "id": "ice-ski",
+    "world": "ice",
+    "grade": 1,
+    "en": "ski",
+    "pl": "jeździć na nartach"
+  },
+  {
+    "id": "ice-slide",
+    "world": "ice",
+    "grade": 1,
+    "en": "slide",
+    "pl": "ślizgać się"
+  },
+  {
+    "id": "ice-snowman",
+    "world": "ice",
+    "grade": 2,
+    "en": "snowman",
+    "pl": "bałwan"
+  },
+  {
+    "id": "ice-snowflake",
+    "world": "ice",
+    "grade": 2,
+    "en": "snowflake",
+    "pl": "płatek śniegu"
+  },
+  {
+    "id": "ice-icicle",
+    "world": "ice",
+    "grade": 2,
+    "en": "icicle",
+    "pl": "sopel lodu"
+  },
+  {
+    "id": "ice-freezing",
+    "world": "ice",
+    "grade": 2,
+    "en": "freezing",
+    "pl": "mroźny"
+  },
+  {
+    "id": "ice-slippery",
+    "world": "ice",
+    "grade": 2,
+    "en": "slippery",
+    "pl": "śliski"
+  },
+  {
+    "id": "ice-mittens",
+    "world": "ice",
+    "grade": 2,
+    "en": "mittens",
+    "pl": "rękawiczki jednopalczaste"
+  },
+  {
+    "id": "ice-blanket",
+    "world": "ice",
+    "grade": 2,
+    "en": "blanket",
+    "pl": "koc"
+  },
+  {
+    "id": "ice-fireplace",
+    "world": "ice",
+    "grade": 2,
+    "en": "fireplace",
+    "pl": "kominek"
+  },
+  {
+    "id": "ice-footprint",
+    "world": "ice",
+    "grade": 2,
+    "en": "footprint",
+    "pl": "ślad stopy"
+  },
+  {
+    "id": "ice-snowball",
+    "world": "ice",
+    "grade": 2,
+    "en": "snowball",
+    "pl": "śnieżka"
+  },
+  {
+    "id": "ice-snowstorm",
+    "world": "ice",
+    "grade": 2,
+    "en": "snowstorm",
+    "pl": "śnieżyca"
+  },
+  {
+    "id": "ice-shelter",
+    "world": "ice",
+    "grade": 2,
+    "en": "shelter",
+    "pl": "schronienie"
+  },
+  {
+    "id": "ice-warmth",
+    "world": "ice",
+    "grade": 2,
+    "en": "warmth",
+    "pl": "ciepło"
+  },
+  {
+    "id": "ice-explore",
+    "world": "ice",
+    "grade": 2,
+    "en": "explore",
+    "pl": "odkrywać"
+  },
+  {
+    "id": "ice-protect",
+    "world": "ice",
+    "grade": 2,
+    "en": "protect",
+    "pl": "chronić"
+  },
+  {
+    "id": "ice-temperature",
+    "world": "ice",
+    "grade": 3,
+    "en": "temperature",
+    "pl": "temperatura"
+  },
+  {
+    "id": "ice-avalanche",
+    "world": "ice",
+    "grade": 3,
+    "en": "avalanche",
+    "pl": "lawina"
+  },
+  {
+    "id": "ice-glacier",
+    "world": "ice",
+    "grade": 3,
+    "en": "glacier",
+    "pl": "lodowiec"
+  },
+  {
+    "id": "ice-hibernate",
+    "world": "ice",
+    "grade": 3,
+    "en": "hibernate",
+    "pl": "hibernować"
+  },
+  {
+    "id": "ice-survive",
+    "world": "ice",
+    "grade": 3,
+    "en": "survive",
+    "pl": "przetrwać"
+  },
+  {
+    "id": "ice-insulation",
+    "world": "ice",
+    "grade": 3,
+    "en": "insulation",
+    "pl": "izolacja cieplna"
+  },
+  {
+    "id": "ice-expedition",
+    "world": "ice",
+    "grade": 3,
+    "en": "expedition",
+    "pl": "wyprawa"
+  },
+  {
+    "id": "ice-landscape",
+    "world": "ice",
+    "grade": 3,
+    "en": "landscape",
+    "pl": "krajobraz"
+  },
+  {
+    "id": "ice-forecast",
+    "world": "ice",
+    "grade": 3,
+    "en": "forecast",
+    "pl": "prognoza pogody"
+  },
+  {
+    "id": "ice-wilderness",
+    "world": "ice",
+    "grade": 3,
+    "en": "wilderness",
+    "pl": "dzika przyroda"
+  },
+  {
+    "id": "temple-temple",
+    "world": "temple",
+    "grade": 1,
+    "en": "temple",
+    "pl": "świątynia"
+  },
+  {
+    "id": "temple-castle",
+    "world": "temple",
+    "grade": 1,
+    "en": "castle",
+    "pl": "zamek"
+  },
+  {
+    "id": "temple-tower",
+    "world": "temple",
+    "grade": 1,
+    "en": "tower",
+    "pl": "wieża"
+  },
+  {
+    "id": "temple-wall",
+    "world": "temple",
+    "grade": 1,
+    "en": "wall",
+    "pl": "ściana"
+  },
+  {
+    "id": "temple-floor",
+    "world": "temple",
+    "grade": 1,
+    "en": "floor",
+    "pl": "podłoga"
+  },
+  {
+    "id": "temple-stairs",
+    "world": "temple",
+    "grade": 1,
+    "en": "stairs",
+    "pl": "schody"
+  },
+  {
+    "id": "temple-room",
+    "world": "temple",
+    "grade": 1,
+    "en": "room",
+    "pl": "pokój"
+  },
+  {
+    "id": "temple-door",
+    "world": "temple",
+    "grade": 1,
+    "en": "door",
+    "pl": "drzwi"
+  },
+  {
+    "id": "temple-key",
+    "world": "temple",
+    "grade": 1,
+    "en": "key",
+    "pl": "klucz"
+  },
+  {
+    "id": "temple-lock",
+    "world": "temple",
+    "grade": 1,
+    "en": "lock",
+    "pl": "zamek na klucz"
+  },
+  {
+    "id": "temple-box",
+    "world": "temple",
+    "grade": 1,
+    "en": "box",
+    "pl": "pudełko"
+  },
+  {
+    "id": "temple-chest",
+    "world": "temple",
+    "grade": 1,
+    "en": "chest",
+    "pl": "skrzynia"
+  },
+  {
+    "id": "temple-map",
+    "world": "temple",
+    "grade": 1,
+    "en": "map",
+    "pl": "mapa"
+  },
+  {
+    "id": "temple-book",
+    "world": "temple",
+    "grade": 1,
+    "en": "book",
+    "pl": "książka"
+  },
+  {
+    "id": "temple-letter",
+    "world": "temple",
+    "grade": 1,
+    "en": "letter",
+    "pl": "list"
+  },
+  {
+    "id": "temple-picture",
+    "world": "temple",
+    "grade": 1,
+    "en": "picture",
+    "pl": "obrazek"
+  },
+  {
+    "id": "temple-mirror",
+    "world": "temple",
+    "grade": 1,
+    "en": "mirror",
+    "pl": "lustro"
+  },
+  {
+    "id": "temple-torch",
+    "world": "temple",
+    "grade": 1,
+    "en": "torch",
+    "pl": "latarka"
+  },
+  {
+    "id": "temple-candle",
+    "world": "temple",
+    "grade": 1,
+    "en": "candle",
+    "pl": "świeca"
+  },
+  {
+    "id": "temple-shadow",
+    "world": "temple",
+    "grade": 1,
+    "en": "shadow",
+    "pl": "cień"
+  },
+  {
+    "id": "temple-stone",
+    "world": "temple",
+    "grade": 1,
+    "en": "stone",
+    "pl": "kamień"
+  },
+  {
+    "id": "temple-bridge",
+    "world": "temple",
+    "grade": 1,
+    "en": "bridge",
+    "pl": "most"
+  },
+  {
+    "id": "temple-river",
+    "world": "temple",
+    "grade": 1,
+    "en": "river",
+    "pl": "rzeka"
+  },
+  {
+    "id": "temple-path",
+    "world": "temple",
+    "grade": 1,
+    "en": "path",
+    "pl": "ścieżka"
+  },
+  {
+    "id": "temple-secret",
+    "world": "temple",
+    "grade": 1,
+    "en": "secret",
+    "pl": "sekret"
+  },
+  {
+    "id": "temple-clue",
+    "world": "temple",
+    "grade": 1,
+    "en": "clue",
+    "pl": "wskazówka"
+  },
+  {
+    "id": "temple-puzzle",
+    "world": "temple",
+    "grade": 1,
+    "en": "puzzle",
+    "pl": "łamigłówka"
+  },
+  {
+    "id": "temple-riddle",
+    "world": "temple",
+    "grade": 1,
+    "en": "riddle",
+    "pl": "zagadka"
+  },
+  {
+    "id": "temple-answer",
+    "world": "temple",
+    "grade": 1,
+    "en": "answer",
+    "pl": "odpowiedź"
+  },
+  {
+    "id": "temple-question",
+    "world": "temple",
+    "grade": 1,
+    "en": "question",
+    "pl": "pytanie"
+  },
+  {
+    "id": "temple-entrance",
+    "world": "temple",
+    "grade": 2,
+    "en": "entrance",
+    "pl": "wejście"
+  },
+  {
+    "id": "temple-exit",
+    "world": "temple",
+    "grade": 2,
+    "en": "exit",
+    "pl": "wyjście"
+  },
+  {
+    "id": "temple-passage",
+    "world": "temple",
+    "grade": 2,
+    "en": "passage",
+    "pl": "przejście"
+  },
+  {
+    "id": "temple-statue",
+    "world": "temple",
+    "grade": 2,
+    "en": "statue",
+    "pl": "posąg"
+  },
+  {
+    "id": "temple-ancient",
+    "world": "temple",
+    "grade": 2,
+    "en": "ancient",
+    "pl": "starożytny"
+  },
+  {
+    "id": "temple-hidden",
+    "world": "temple",
+    "grade": 2,
+    "en": "hidden",
+    "pl": "ukryty"
+  },
+  {
+    "id": "temple-discover",
+    "world": "temple",
+    "grade": 2,
+    "en": "discover",
+    "pl": "odkrywać"
+  },
+  {
+    "id": "temple-solve",
+    "world": "temple",
+    "grade": 2,
+    "en": "solve",
+    "pl": "rozwiązywać"
+  },
+  {
+    "id": "temple-remember",
+    "world": "temple",
+    "grade": 2,
+    "en": "remember",
+    "pl": "pamiętać"
+  },
+  {
+    "id": "temple-compare",
+    "world": "temple",
+    "grade": 2,
+    "en": "compare",
+    "pl": "porównywać"
+  },
+  {
+    "id": "temple-choose",
+    "world": "temple",
+    "grade": 2,
+    "en": "choose",
+    "pl": "wybierać"
+  },
+  {
+    "id": "temple-pattern",
+    "world": "temple",
+    "grade": 2,
+    "en": "pattern",
+    "pl": "wzór"
+  },
+  {
+    "id": "temple-symbol",
+    "world": "temple",
+    "grade": 2,
+    "en": "symbol",
+    "pl": "symbol"
+  },
+  {
+    "id": "temple-message",
+    "world": "temple",
+    "grade": 2,
+    "en": "message",
+    "pl": "wiadomość"
+  },
+  {
+    "id": "temple-mystery",
+    "world": "temple",
+    "grade": 2,
+    "en": "mystery",
+    "pl": "tajemnica"
+  },
+  {
+    "id": "temple-legend",
+    "world": "temple",
+    "grade": 3,
+    "en": "legend",
+    "pl": "legenda"
+  },
+  {
+    "id": "temple-artifact",
+    "world": "temple",
+    "grade": 3,
+    "en": "artifact",
+    "pl": "artefakt"
+  },
+  {
+    "id": "temple-inscription",
+    "world": "temple",
+    "grade": 3,
+    "en": "inscription",
+    "pl": "inskrypcja"
+  },
+  {
+    "id": "temple-chamber",
+    "world": "temple",
+    "grade": 3,
+    "en": "chamber",
+    "pl": "komnata"
+  },
+  {
+    "id": "temple-treasure",
+    "world": "temple",
+    "grade": 3,
+    "en": "treasure",
+    "pl": "skarb"
+  },
+  {
+    "id": "temple-knowledge",
+    "world": "temple",
+    "grade": 3,
+    "en": "knowledge",
+    "pl": "wiedza"
+  },
+  {
+    "id": "temple-wisdom",
+    "world": "temple",
+    "grade": 3,
+    "en": "wisdom",
+    "pl": "mądrość"
+  },
+  {
+    "id": "temple-sequence",
+    "world": "temple",
+    "grade": 3,
+    "en": "sequence",
+    "pl": "sekwencja"
+  },
+  {
+    "id": "temple-challenge",
+    "world": "temple",
+    "grade": 3,
+    "en": "challenge",
+    "pl": "wyzwanie"
+  },
+  {
+    "id": "temple-achievement",
+    "world": "temple",
+    "grade": 3,
+    "en": "achievement",
+    "pl": "osiągnięcie"
   }
 ]

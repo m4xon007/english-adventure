@@ -154,5 +154,41 @@
     },
     "stages": 4,
     "recapQuestions": 10
+  },
+  {
+    "id": "robots",
+    "name": "Miasto Robotów",
+    "emoji": "🤖",
+    "desc": "Technologia, wynalazki i codzienne czynności",
+    "hero": {
+      "emoji": "🤖",
+      "name": "Robocik Błysk"
+    },
+    "stages": 4,
+    "recapQuestions": 10
+  },
+  {
+    "id": "ice",
+    "name": "Lodowa Kraina",
+    "emoji": "❄️",
+    "desc": "Śnieg, pogoda, ubrania i zimowe przygody",
+    "hero": {
+      "emoji": "🐧",
+      "name": "Pingwinek Puszek"
+    },
+    "stages": 4,
+    "recapQuestions": 10
+  },
+  {
+    "id": "temple",
+    "name": "Świątynia Tajemnic",
+    "emoji": "🏯",
+    "desc": "Zagadki, odkrycia i tajemnicze ruiny",
+    "hero": {
+      "emoji": "🦉",
+      "name": "Sowa Atena"
+    },
+    "stages": 4,
+    "recapQuestions": 10
   }
 ]

@@ -818,6 +818,806 @@
         "s"
       ],
       "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "be-3",
+      "topic": "be",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "The robot ___ ready.",
+      "correct": "is",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "be-4",
+      "topic": "be",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "The gloves ___ warm.",
+      "correct": "are",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "my-3",
+      "topic": "my",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "This is ___ computer. (mój)",
+      "correct": "my",
+      "options": [
+        "my",
+        "your",
+        "his",
+        "her"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "my-4",
+      "topic": "my",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "Put on ___ scarf. (twój)",
+      "correct": "your",
+      "options": [
+        "your",
+        "my",
+        "our",
+        "his"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "this-3",
+      "topic": "this",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ is a new machine. (To jest nowa maszyna.)",
+      "correct": "This",
+      "options": [
+        "This",
+        "Those",
+        "These",
+        "They"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "this-4",
+      "topic": "this",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "___ is a secret door. (To są drzwi do sekretnej komnaty.)",
+      "correct": "This",
+      "options": [
+        "This",
+        "These",
+        "Those",
+        "They"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "article-3",
+      "topic": "article",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "It is ___ robot.",
+      "correct": "a",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "article-4",
+      "topic": "article",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "I found ___ old key.",
+      "correct": "an",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "two"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "plural-3",
+      "topic": "plural",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "One robot, two ___.",
+      "correct": "robots",
+      "options": [
+        "robots",
+        "robot",
+        "robotes",
+        "roboties"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "plural-4",
+      "topic": "plural",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "One glove, two ___.",
+      "correct": "gloves",
+      "options": [
+        "gloves",
+        "glove",
+        "glovies",
+        "glovees"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "like-3",
+      "topic": "like",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "I ___ snow. (lubię)",
+      "correct": "like",
+      "options": [
+        "like",
+        "likes",
+        "don't",
+        "does"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "like-4",
+      "topic": "like",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "He ___ computers. (lubi)",
+      "correct": "likes",
+      "options": [
+        "likes",
+        "like",
+        "don't",
+        "can"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "what-3",
+      "topic": "what",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "___ is in the box? (Co)",
+      "correct": "What",
+      "options": [
+        "What",
+        "Who",
+        "When",
+        "Why"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "what-4",
+      "topic": "what",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ is that engineer? (Kto)",
+      "correct": "Who",
+      "options": [
+        "Who",
+        "What",
+        "Where",
+        "When"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "commands-3",
+      "topic": "commands",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "___ your hat, please. (Załóż)",
+      "correct": "Put on",
+      "options": [
+        "Put on",
+        "Puts on",
+        "Putting",
+        "Put"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "commands-4",
+      "topic": "commands",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "___ the door, please.",
+      "correct": "Open",
+      "options": [
+        "Open",
+        "Opens",
+        "Opening",
+        "Opened"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "can-4",
+      "topic": "can",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "A robot ___ work all day. (potrafi)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "can-5",
+      "topic": "can",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "A penguin ___ fly.",
+      "correct": "can't",
+      "options": [
+        "can't",
+        "can",
+        "has",
+        "does"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "can-q-3",
+      "topic": "can-q",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "___ a penguin swim?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Does",
+        "Has",
+        "Is"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "can-q-4",
+      "topic": "can-q",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ you fix the robot?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Does",
+        "Has",
+        "Are"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "have-3",
+      "topic": "have",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "I ___ got a tablet.",
+      "correct": "have",
+      "options": [
+        "have",
+        "has",
+        "am",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "have-4",
+      "topic": "have",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "We ___ got warm coats.",
+      "correct": "have",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "has-3",
+      "topic": "has",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "The robot ___ got a camera.",
+      "correct": "has",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "has-4",
+      "topic": "has",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "She ___ got a secret map.",
+      "correct": "has",
+      "options": [
+        "has",
+        "have",
+        "am",
+        "are"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "have-q-3",
+      "topic": "have-q",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "___ you got warm gloves?",
+      "correct": "Have",
+      "options": [
+        "Have",
+        "Has",
+        "Do",
+        "Are"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "have-q-4",
+      "topic": "have-q",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "___ they got a key?",
+      "correct": "Have",
+      "options": [
+        "Have",
+        "Has",
+        "Do",
+        "Is"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "there-3",
+      "topic": "there",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "There ___ three computers.",
+      "correct": "are",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "has"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "there-4",
+      "topic": "there",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "There ___ a secret passage.",
+      "correct": "is",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "have"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "prepositions-3",
+      "topic": "prepositions",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "The hat is ___ the chair. (na)",
+      "correct": "on",
+      "options": [
+        "on",
+        "under",
+        "in",
+        "behind"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "prepositions-4",
+      "topic": "prepositions",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "The key is ___ the box. (w)",
+      "correct": "in",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "next to"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "pronouns-3",
+      "topic": "pronouns",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ is a new robot.",
+      "correct": "It",
+      "options": [
+        "It",
+        "He",
+        "She",
+        "They"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "pronouns-4",
+      "topic": "pronouns",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "___ is my sister.",
+      "correct": "She",
+      "options": [
+        "She",
+        "He",
+        "It",
+        "We"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "like-q-3",
+      "topic": "like-q",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "___ you like winter?",
+      "correct": "Do",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Is"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "like-q-4",
+      "topic": "like-q",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ he like robots?",
+      "correct": "Does",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Can"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "present-i-3",
+      "topic": "present-i",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "We ___ computers every day.",
+      "correct": "use",
+      "options": [
+        "use",
+        "uses",
+        "using",
+        "used"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "present-i-4",
+      "topic": "present-i",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "I ___ puzzles every day.",
+      "correct": "solve",
+      "options": [
+        "solve",
+        "solves",
+        "solving",
+        "solved"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "present-he-3",
+      "topic": "present-he",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "He ___ the robot every day.",
+      "correct": "fixes",
+      "options": [
+        "fixes",
+        "fix",
+        "fixing",
+        "fixed"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "present-he-4",
+      "topic": "present-he",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "She ___ to school in winter.",
+      "correct": "walks",
+      "options": [
+        "walks",
+        "walk",
+        "walking",
+        "walked"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "dont-3",
+      "topic": "dont",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "They ___ use the tablet at night.",
+      "correct": "don't",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "hasn't"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "dont-4",
+      "topic": "dont",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "He ___ like cold weather.",
+      "correct": "doesn't",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "does-3",
+      "topic": "does",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ she use a computer?",
+      "correct": "Does",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "does-4",
+      "topic": "does",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "___ they ski in winter?",
+      "correct": "Do",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Has"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "continuous-3",
+      "topic": "continuous",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "The robot is ___ the floor.",
+      "correct": "cleaning",
+      "options": [
+        "cleaning",
+        "clean",
+        "cleans",
+        "cleaned"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "continuous-4",
+      "topic": "continuous",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "They are ___ a snowman.",
+      "correct": "building",
+      "options": [
+        "building",
+        "build",
+        "builds",
+        "built"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "doing-3",
+      "topic": "doing",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "What ___ the robots doing?",
+      "correct": "are",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "doing-4",
+      "topic": "doing",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "I am ___ on the ice.",
+      "correct": "skating",
+      "options": [
+        "skating",
+        "skate",
+        "skates",
+        "skated"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "how-many-3",
+      "topic": "how-many",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "How ___ robots are there?",
+      "correct": "many",
+      "options": [
+        "many",
+        "much",
+        "more",
+        "most"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "how-many-4",
+      "topic": "how-many",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "How ___ snow is there?",
+      "correct": "much",
+      "options": [
+        "much",
+        "many",
+        "more",
+        "most"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "whose-3",
+      "topic": "whose",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "___ laptop is this?",
+      "correct": "Whose",
+      "options": [
+        "Whose",
+        "Who",
+        "What",
+        "Where"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "whose-4",
+      "topic": "whose",
+      "worldIds": [
+        "temple"
+      ],
+      "display": "This is Anna___ map.",
+      "correct": "'s",
+      "options": [
+        "'s",
+        "s'",
+        "es",
+        "s"
+      ],
+      "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
     }
   ]
 }

@@ -24,11 +24,14 @@
     "title": "Tajemnica Zaginionego Królestwa",
     "subtitle": "Wyprawa II",
     "emoji": "🏝️",
-    "description": "Trzy nowe krainy, 165 słówek i trudniejsze zadania. Ukończ Wyprawę I, by wyruszyć dalej!",
+    "description": "Sześć nowych krain, 330 słówek i trudniejsze zadania. Ukończ Wyprawę I, by wyruszyć dalej!",
     "worldIds": [
       "underwater",
       "pirates",
-      "volcano"
+      "volcano",
+      "robots",
+      "ice",
+      "temple"
     ],
     "status": "available"
   }
