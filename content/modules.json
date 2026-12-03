@@ -13,6 +13,12 @@
       "source": "./grammar.json",
       "enabled": true,
       "exercises": "./grammar-exercises.json"
+    },
+    {
+      "id": "context",
+      "type": "context",
+      "source": "./context-exercises.json",
+      "enabled": true
     }
   ]
 }

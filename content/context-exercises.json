@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "forest-dialogue-1",
+      "world": "forest",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: What animal can jump?\nB: A rabbit can jump.",
+      "prompt": "Which animal can jump?",
+      "correct": "rabbit",
+      "options": [
+        "rabbit",
+        "turtle",
+        "whale",
+        "crab"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "forest-reading-1",
+      "world": "forest",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The fox is hiding behind a tree. The rabbit is near the river.",
+      "prompt": "Where is the fox?",
+      "correct": "behind a tree",
+      "options": [
+        "behind a tree",
+        "in the river",
+        "in a house",
+        "on the mountain"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "food-dialogue-1",
+      "world": "food",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: What would you like for lunch?\nB: A cheese sandwich, please.",
+      "prompt": "What does the child want?",
+      "correct": "a sandwich",
+      "options": [
+        "a sandwich",
+        "a pizza",
+        "a salad",
+        "an apple"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "food-reading-1",
+      "world": "food",
+      "grade": 2,
+      "kind": "reading",
+      "text": "Emma has an apple and a banana. She eats the banana first.",
+      "prompt": "What does Emma eat first?",
+      "correct": "a banana",
+      "options": [
+        "a banana",
+        "an apple",
+        "a sandwich",
+        "a carrot"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "school-dialogue-1",
+      "world": "school",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Have you got a pencil?\nB: Yes, it is in my bag.",
+      "prompt": "Where is the pencil?",
+      "correct": "in the bag",
+      "options": [
+        "in the bag",
+        "on the chair",
+        "under the desk",
+        "at home"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "school-reading-1",
+      "world": "school",
+      "grade": 2,
+      "kind": "reading",
+      "text": "Tom reads a book before lunch. Then he draws a picture.",
+      "prompt": "What does Tom do after reading?",
+      "correct": "draws a picture",
+      "options": [
+        "draws a picture",
+        "runs outside",
+        "goes home",
+        "plays football"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "home-dialogue-1",
+      "world": "home",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Where is Mum?\nB: She is cooking in the kitchen.",
+      "prompt": "Where is Mum?",
+      "correct": "in the kitchen",
+      "options": [
+        "in the kitchen",
+        "in the garden",
+        "in the bathroom",
+        "at school"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "home-reading-1",
+      "world": "home",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The cat sleeps on the sofa, but the dog sleeps under the table.",
+      "prompt": "Where does the dog sleep?",
+      "correct": "under the table",
+      "options": [
+        "under the table",
+        "on the sofa",
+        "on the bed",
+        "in the garden"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "sports-dialogue-1",
+      "world": "sports",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Can you swim?\nB: Yes, but I cannot dive.",
+      "prompt": "What can the child do?",
+      "correct": "swim",
+      "options": [
+        "swim",
+        "dive",
+        "fly",
+        "ski"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "sports-reading-1",
+      "world": "sports",
+      "grade": 2,
+      "kind": "reading",
+      "text": "Leo plays basketball on Monday and football on Friday.",
+      "prompt": "What does Leo play on Friday?",
+      "correct": "football",
+      "options": [
+        "football",
+        "basketball",
+        "tennis",
+        "volleyball"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "weather-dialogue-1",
+      "world": "weather",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Is it sunny today?\nB: No, it is windy and cloudy.",
+      "prompt": "What is the weather like?",
+      "correct": "windy and cloudy",
+      "options": [
+        "windy and cloudy",
+        "sunny and hot",
+        "snowy and cold",
+        "rainy and warm"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "weather-reading-1",
+      "world": "weather",
+      "grade": 2,
+      "kind": "reading",
+      "text": "It is raining. Maya takes an umbrella and puts on her boots.",
+      "prompt": "Why does Maya take an umbrella?",
+      "correct": "because it is raining",
+      "options": [
+        "because it is raining",
+        "because it is hot",
+        "because it is windy",
+        "because it is dark"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "city-dialogue-1",
+      "world": "city",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: How can we get to the museum?\nB: Take the bus from the station.",
+      "prompt": "How do they get to the museum?",
+      "correct": "by bus",
+      "options": [
+        "by bus",
+        "by train",
+        "by bike",
+        "on foot"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "city-reading-1",
+      "world": "city",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The library is next to the park. The cinema is opposite the library.",
+      "prompt": "What is next to the park?",
+      "correct": "the library",
+      "options": [
+        "the library",
+        "the cinema",
+        "the school",
+        "the airport"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "space-dialogue-1",
+      "world": "space",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: What can you see through the telescope?\nB: I can see the Moon.",
+      "prompt": "What can the child see?",
+      "correct": "the Moon",
+      "options": [
+        "the Moon",
+        "the Sun",
+        "the Earth",
+        "a spaceship"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "space-reading-1",
+      "world": "space",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The astronaut visits the space station. She returns to Earth on Sunday.",
+      "prompt": "Where does the astronaut return?",
+      "correct": "to Earth",
+      "options": [
+        "to Earth",
+        "to the Moon",
+        "to Mars",
+        "to the station"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "dragon-dialogue-1",
+      "world": "dragon",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Are you afraid of the dragon?\nB: No, it is small and friendly.",
+      "prompt": "How does the child describe the dragon?",
+      "correct": "small and friendly",
+      "options": [
+        "small and friendly",
+        "big and angry",
+        "fast and dangerous",
+        "sad and tired"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "dragon-reading-1",
+      "world": "dragon",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The brave knight helps a sad dragon find its lost friend.",
+      "prompt": "Why does the dragon need help?",
+      "correct": "it lost its friend",
+      "options": [
+        "it lost its friend",
+        "it is hungry",
+        "it wants a sword",
+        "it is sleeping"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "castle-dialogue-1",
+      "world": "castle",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Where is the treasure?\nB: Look under the old wooden table.",
+      "prompt": "Where is the treasure?",
+      "correct": "under the table",
+      "options": [
+        "under the table",
+        "in the tower",
+        "behind the door",
+        "on the roof"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "castle-reading-1",
+      "world": "castle",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The princess opens the blue door and finds a golden key.",
+      "prompt": "What does the princess find?",
+      "correct": "a golden key",
+      "options": [
+        "a golden key",
+        "a silver ring",
+        "a magic book",
+        "a map"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "underwater-dialogue-1",
+      "world": "underwater",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Can a dolphin breathe underwater?\nB: No, it must come to the surface.",
+      "prompt": "What must the dolphin do?",
+      "correct": "come to the surface",
+      "options": [
+        "come to the surface",
+        "walk on sand",
+        "hide in a cave",
+        "climb a tree"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "underwater-reading-1",
+      "world": "underwater",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The diver sees a turtle near the reef and a shark far away.",
+      "prompt": "Which animal is near the reef?",
+      "correct": "a turtle",
+      "options": [
+        "a turtle",
+        "a shark",
+        "a dolphin",
+        "a seal"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "pirates-dialogue-1",
+      "world": "pirates",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Where shall we sail, Captain?\nB: Go north and look for the lighthouse.",
+      "prompt": "Which direction should they sail?",
+      "correct": "north",
+      "options": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "pirates-reading-1",
+      "world": "pirates",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The pirate finds a map inside a barrel. The key is under the deck.",
+      "prompt": "Where is the map?",
+      "correct": "inside a barrel",
+      "options": [
+        "inside a barrel",
+        "under the deck",
+        "inside a chest",
+        "on the island"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "volcano-dialogue-1",
+      "world": "volcano",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Is it safe to walk near the lava?\nB: No! Stay on the path.",
+      "prompt": "What should they do?",
+      "correct": "stay on the path",
+      "options": [
+        "stay on the path",
+        "touch the lava",
+        "climb into the crater",
+        "jump into the river"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "volcano-reading-1",
+      "world": "volcano",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The monkey climbs a tree when the volcano makes a loud noise.",
+      "prompt": "What does the monkey do?",
+      "correct": "climbs a tree",
+      "options": [
+        "climbs a tree",
+        "hides in a cave",
+        "swims in a river",
+        "runs to the sea"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "robots-dialogue-1",
+      "world": "robots",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Why is the robot not moving?\nB: Its battery is empty.",
+      "prompt": "Why is the robot not moving?",
+      "correct": "the battery is empty",
+      "options": [
+        "the battery is empty",
+        "it is sleeping",
+        "the door is closed",
+        "the cable is long"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "robots-reading-1",
+      "world": "robots",
+      "grade": 2,
+      "kind": "reading",
+      "text": "Mia turns on the computer, writes a message and then prints it.",
+      "prompt": "What does Mia do last?",
+      "correct": "prints the message",
+      "options": [
+        "prints the message",
+        "turns on the computer",
+        "writes a message",
+        "takes a photo"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "ice-dialogue-1",
+      "world": "ice",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: Have you got your gloves?\nB: Yes, but I forgot my scarf.",
+      "prompt": "What did the child forget?",
+      "correct": "a scarf",
+      "options": [
+        "a scarf",
+        "gloves",
+        "boots",
+        "a hat"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "ice-reading-1",
+      "world": "ice",
+      "grade": 2,
+      "kind": "reading",
+      "text": "The lake is frozen, so the children skate instead of swimming.",
+      "prompt": "What do the children do?",
+      "correct": "skate",
+      "options": [
+        "skate",
+        "swim",
+        "dive",
+        "run"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "temple-dialogue-1",
+      "world": "temple",
+      "grade": 2,
+      "kind": "dialogue",
+      "text": "A: I found a key! Where is the door?\nB: It is behind the statue.",
+      "prompt": "Where is the door?",
+      "correct": "behind the statue",
+      "options": [
+        "behind the statue",
+        "inside a book",
+        "under the bridge",
+        "next to the river"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    },
+    {
+      "id": "temple-reading-1",
+      "world": "temple",
+      "grade": 2,
+      "kind": "reading",
+      "text": "First, the owl reads a clue. Next, she opens the box. Finally, she finds a map.",
+      "prompt": "What does the owl find at the end?",
+      "correct": "a map",
+      "options": [
+        "a map",
+        "a key",
+        "a book",
+        "a stone"
+      ],
+      "hint": "Poszukaj informacji związanej z pytaniem."
+    }
+  ]
+}
