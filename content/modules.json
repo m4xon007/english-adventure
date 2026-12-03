@@ -11,7 +11,8 @@
       "id": "grammar",
       "type": "grammar",
       "source": "./grammar.json",
-      "enabled": false
+      "enabled": true,
+      "exercises": "./grammar-exercises.json"
     }
   ]
 }

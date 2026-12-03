@@ -1,4 +1,4 @@
-# English Adventure – Misja 25 🦄 — v1.7.0
+# English Adventure – Misja 25 🦄 — v1.8.0
 
 Gra edukacyjna PWA dla dzieci uczących się angielskiego (klasy 1–3), zoptymalizowana dla dzieci z co najmniej rokiem nauki.
 
@@ -70,14 +70,14 @@ Odkrywca: 18/25. Ekspert: 21/25. Mistrz: 22/25 oraz 18 poprawnych za pierwszym r
 Każda kraina ma cztery etapy: Odkrywca (18/25), Ekspert (21/25), Mistrz Krainy (22/25 i 18 bez błędu) oraz Wielki Sprawdzian (22/25 i 18 bez błędu za pierwszym razem, bez podpowiedzi). Sprawdzian dobiera 25 różnych słów ze słownika danej krainy, preferując zadania pisowni, słuchania i zdań. Dopiero zaliczenie sprawdzianu odblokowuje kolejną krainę. Profile, stare wyniki, naklejki i ukończone etapy 1–3 pozostają zachowane; przy 3/4 gracz przechodzi do sprawdzianu.
 
 
-## v1.7.0 — ciekawsze komentarze i rzadsza nagroda czasu
+## v1.8.0 — ciekawsze komentarze i rzadsza nagroda czasu
 - 140 komentarzy pozytywnych, 24 zachęt do drugiej próby, 23 komunikatów do powtórki. Nie powtarzamy ostatnich 12 komentarzy.
 - 240 różnych naklejek (emoji i warianty ozdobne), najpierw losujemy niezdobyte wzory.
 - Bonus +5 minut wyłącznie za Wielki Sprawdzian (25/25 poprawnych, minimum 20 za pierwszym razem bez podpowiedzi, zero użytych podpowiedzi), maksimum jedna nagroda w danej krainie oraz jedna dziennie.
 - Zwykły próg zaliczenia Wielkiego Sprawdzianu pozostaje bez zmian: 22/25 (88%) i 18 za pierwszym razem bez podpowiedzi.
 
 
-## v1.7.0 – gra planszowa i program nauki
+## v1.8.0 – gra planszowa i program nauki
 - Zachowano 10 krain jako interaktywną trasę na mapie; docelowo 12 po uzupełnieniu słownictwa.
 - W każdej krainie 4 etapy i postać do uratowania. Wielki Sprawdzian obejmuje do 5/25 pytań z poprzednich krain.
 - Pierwsze zaliczenie sprawdzianu i uratowanie postaci przyznaje informację o bonusie +5 min. Powtórne ukończenie tej samej krainy nie daje kolejnego bonusu.
@@ -86,7 +86,7 @@ Każda kraina ma cztery etapy: Odkrywca (18/25), Ekspert (21/25), Mistrz Krainy 
 - Historyczne profile, punkty i odblokowane krainy pozostają zachowane.
 
 
-## v1.7.0 — rozszerzalne krainy
+## v1.8.0 — rozszerzalne krainy
 - Krainy i bohaterowie w `content/worlds.json`: można dodać następny rozdział z własną postacią, pod warunkiem uzupełnienia minimum 25 słówek z `grade: 1` i tym samym `world` w `vocabulary.json`.
 - Księga, mapa, liczniki i odblokowania rosną automatycznie; poprzednie postępy nie są zerowane.
 - Gramatyka w `content/grammar.json`: 25 tematów, statusy osobno dla profilu. `content/modules.json`: rejestr na przyszłość. Na razie pytania tylko ze słówek.
@@ -94,22 +94,29 @@ Każda kraina ma cztery etapy: Odkrywca (18/25), Ekspert (21/25), Mistrz Krainy 
 - TypeScript/Vite i generowanie zadań gramatycznych pozostają osobnym etapem.
 
 
-## v1.7.0 – Wielkie Wyprawy
+## v1.8.0 – Wielkie Wyprawy
 - Osobny wybór wypraw; obecne 10 krain stanowi Wyprawę I. Wyprawa II jest zapowiedziana, ale nie jest jeszcze grywalna – wymaga nowych zadań i słownictwa.
 - `content/expeditions.json` określa wyprawy, ich kolejność i krainy.
 - Nowa nagroda +5 minut maksymalnie raz na dzień i profil; wszystkie postacie i naklejki nadal można zdobywać bez limitu.
 - Zachowano identyfikatory krain, postępy i dane lokalne. Brak zmian w zadaniach gramatycznych.
 
 
-## v1.7.0 – trudniejsze ćwiczenia
+## v1.8.0 – trudniejsze ćwiczenia
 - Trzy nowe rodzaje: wpisywanie angielskiego słowa samodzielnie, układanie całego zdania z wyrazów, odnajdywanie literówki w przygotowanym zdaniu.
 - Zadania wymagające samodzielności są szczególnie częste w Mistrzu Krainy i Wielkim Sprawdzianie; wcześniejsze etapy stopniowo je wprowadzają.
 - Zdania pochodzą z ręcznie przygotowanej i istniejącej bazy zdań. Jeśli dla słowa brak zweryfikowanego zdania, aplikacja używa innych zadań, zamiast wymyślać nienaturalny tekst.
 - Panel rodzica, limit nagród, wyprawy i profile zachowane. Zadania gramatyczne nadal nie są aktywowane.
 
 
-## v1.7.0 — Wyprawa II: trzy nowe krainy
+## v1.8.0 — Wyprawa II: trzy nowe krainy
 - Podwodne Królestwo, Wyspa Piratów, Wulkaniczna Dżungla: po 55 słówek (30 klasa 1, 15 klasa 2, 10 klasa 3), 165 razem.
 - Odblokowanie drugiej wyprawy po zaliczeniu wszystkich dziesięciu krain Wyprawy I; historyczne postępy, nagrody i naklejki zachowane.
 - Wyprawa II wymaga większej samodzielności już od pierwszego etapu, a w Wielkim Sprawdzianie zawiera 10 pytań z wcześniejszych krain.
 - Nowe zdania wspierają układanie wypowiedzi i wyszukiwanie literówek. Konstrukcje gramatyczne z panelu rodzica nadal nie są automatycznie aktywowane.
+
+
+## v1.8.0 – gramatyka pod kontrolą rodzica
+- 51 ręcznie przygotowanych ćwiczeń we wszystkich 25 tematach; pytania wyboru dla statusu «w trakcie nauki», więcej wpisywania dla «utrwalamy» i «opanowane».
+- Status «nie uczyliśmy się» blokuje temat. Zmiany dotyczą tylko nowych misji, bez przebudowy zapisanej w trakcie misji. Maksymalnie 3/5/7/8 zadań gramatycznych w etapach 1/2/3/4, zależnie od dostępnego materiału.
+- Wielki Sprawdzian zachowuje wcześniejszy udział pytań powtórkowych; gramatyka zastępuje tylko pytania bieżącej krainy.
+- Oddzielne statystyki poprawności gramatyki na profil. Brak zmian w punktacji, naklejkach i nagrodach.

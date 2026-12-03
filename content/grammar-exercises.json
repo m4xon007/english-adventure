@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "id": "be-1",
+      "topic": "be",
+      "worldIds": [
+        "forest",
+        "dragon"
+      ],
+      "display": "I ___ happy.",
+      "correct": "am",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "be-2",
+      "topic": "be",
+      "worldIds": [
+        "school",
+        "home"
+      ],
+      "display": "She ___ my friend.",
+      "correct": "is",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "my-1",
+      "topic": "my",
+      "worldIds": [
+        "school"
+      ],
+      "display": "This is ___ backpack. (mój)",
+      "correct": "my",
+      "options": [
+        "my",
+        "your",
+        "his",
+        "her"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "my-2",
+      "topic": "my",
+      "worldIds": [
+        "school"
+      ],
+      "display": "Is this ___ pencil? (twój)",
+      "correct": "your",
+      "options": [
+        "your",
+        "my",
+        "our",
+        "his"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "this-1",
+      "topic": "this",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "___ is a dog. (To jest pies.)",
+      "correct": "This",
+      "options": [
+        "This",
+        "These",
+        "Those",
+        "They"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "this-2",
+      "topic": "this",
+      "worldIds": [
+        "home"
+      ],
+      "display": "___ is my home. (To jest mój dom.)",
+      "correct": "This",
+      "options": [
+        "This",
+        "Those",
+        "These",
+        "They"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "article-1",
+      "topic": "article",
+      "worldIds": [
+        "food"
+      ],
+      "display": "I have ___ apple.",
+      "correct": "an",
+      "options": [
+        "an",
+        "a",
+        "the",
+        "two"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "article-2",
+      "topic": "article",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "She has ___ dog.",
+      "correct": "a",
+      "options": [
+        "a",
+        "an",
+        "two",
+        "many"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "plural-1",
+      "topic": "plural",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "One cat, two ___.",
+      "correct": "cats",
+      "options": [
+        "cats",
+        "cat",
+        "cates",
+        "caties"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "plural-2",
+      "topic": "plural",
+      "worldIds": [
+        "school"
+      ],
+      "display": "One book, three ___.",
+      "correct": "books",
+      "options": [
+        "books",
+        "book",
+        "bookes",
+        "bookies"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "like-1",
+      "topic": "like",
+      "worldIds": [
+        "food"
+      ],
+      "display": "I ___ bananas. (lubię)",
+      "correct": "like",
+      "options": [
+        "like",
+        "likes",
+        "don't",
+        "does"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "like-2",
+      "topic": "like",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "I ___ like spiders. (nie lubię)",
+      "correct": "don't",
+      "options": [
+        "don't",
+        "doesn't",
+        "am",
+        "can"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "what-1",
+      "topic": "what",
+      "worldIds": [
+        "school"
+      ],
+      "display": "___ is your name?",
+      "correct": "What",
+      "options": [
+        "What",
+        "Who",
+        "Where",
+        "When"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "what-2",
+      "topic": "what",
+      "worldIds": [
+        "city"
+      ],
+      "display": "___ is that boy?",
+      "correct": "Who",
+      "options": [
+        "Who",
+        "What",
+        "When",
+        "How"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "commands-1",
+      "topic": "commands",
+      "worldIds": [
+        "school"
+      ],
+      "display": "___ your book, please.",
+      "correct": "Open",
+      "options": [
+        "Open",
+        "Opens",
+        "Opening",
+        "Opened"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "commands-2",
+      "topic": "commands",
+      "worldIds": [
+        "volcano"
+      ],
+      "display": "___ careful!",
+      "correct": "Be",
+      "options": [
+        "Be",
+        "Is",
+        "Are",
+        "Am"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "can-1",
+      "topic": "can",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "A bird ___ fly.",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "can-2",
+      "topic": "can",
+      "worldIds": [
+        "underwater"
+      ],
+      "display": "A fish ___ walk.",
+      "correct": "can't",
+      "options": [
+        "can't",
+        "can",
+        "has",
+        "does"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "can-3",
+      "topic": "can",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "I ___ swim. (umiem pływać)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "am",
+        "have"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "can-q-1",
+      "topic": "can-q",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "___ you ride a bike?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Have",
+        "Is"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "can-q-2",
+      "topic": "can-q",
+      "worldIds": [
+        "underwater"
+      ],
+      "display": "___ a dolphin swim?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Does",
+        "Has",
+        "Are"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "have-1",
+      "topic": "have",
+      "worldIds": [
+        "home"
+      ],
+      "display": "I ___ got a dog.",
+      "correct": "have",
+      "options": [
+        "have",
+        "has",
+        "am",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "have-2",
+      "topic": "have",
+      "worldIds": [
+        "school"
+      ],
+      "display": "We ___ got two pencils.",
+      "correct": "have",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "has-1",
+      "topic": "has",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "She ___ got a cat.",
+      "correct": "has",
+      "options": [
+        "has",
+        "have",
+        "am",
+        "is"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "has-2",
+      "topic": "has",
+      "worldIds": [
+        "pirates"
+      ],
+      "display": "He ___ got a map.",
+      "correct": "has",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "are"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "have-q-1",
+      "topic": "have-q",
+      "worldIds": [
+        "school"
+      ],
+      "display": "___ you got a pen?",
+      "correct": "Have",
+      "options": [
+        "Have",
+        "Has",
+        "Do",
+        "Are"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "have-q-2",
+      "topic": "have-q",
+      "worldIds": [
+        "pirates"
+      ],
+      "display": "___ they got a map?",
+      "correct": "Have",
+      "options": [
+        "Have",
+        "Has",
+        "Are",
+        "Do"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "there-1",
+      "topic": "there",
+      "worldIds": [
+        "home"
+      ],
+      "display": "There ___ a cat on the bed.",
+      "correct": "is",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "have"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "there-2",
+      "topic": "there",
+      "worldIds": [
+        "underwater"
+      ],
+      "display": "There ___ two sharks.",
+      "correct": "are",
+      "options": [
+        "are",
+        "is",
+        "has",
+        "am"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "prepositions-1",
+      "topic": "prepositions",
+      "worldIds": [
+        "home"
+      ],
+      "display": "The cat is ___ the box. (w)",
+      "correct": "in",
+      "options": [
+        "in",
+        "on",
+        "under",
+        "next to"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "prepositions-2",
+      "topic": "prepositions",
+      "worldIds": [
+        "school"
+      ],
+      "display": "The book is ___ the table. (na)",
+      "correct": "on",
+      "options": [
+        "on",
+        "in",
+        "under",
+        "behind"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "pronouns-1",
+      "topic": "pronouns",
+      "worldIds": [
+        "home"
+      ],
+      "display": "___ is my sister.",
+      "correct": "She",
+      "options": [
+        "She",
+        "He",
+        "It",
+        "They"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "pronouns-2",
+      "topic": "pronouns",
+      "worldIds": [
+        "city"
+      ],
+      "display": "___ is a robot.",
+      "correct": "It",
+      "options": [
+        "It",
+        "He",
+        "She",
+        "We"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "like-q-1",
+      "topic": "like-q",
+      "worldIds": [
+        "food"
+      ],
+      "display": "___ you like pizza?",
+      "correct": "Do",
+      "options": [
+        "Do",
+        "Does",
+        "Are",
+        "Have"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "like-q-2",
+      "topic": "like-q",
+      "worldIds": [
+        "food"
+      ],
+      "display": "Do you like apples? Yes, I ___.",
+      "correct": "do",
+      "options": [
+        "do",
+        "does",
+        "am",
+        "have"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "present-i-1",
+      "topic": "present-i",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "I ___ football every day.",
+      "correct": "play",
+      "options": [
+        "play",
+        "plays",
+        "playing",
+        "played"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "present-i-2",
+      "topic": "present-i",
+      "worldIds": [
+        "school"
+      ],
+      "display": "We ___ to school.",
+      "correct": "go",
+      "options": [
+        "go",
+        "goes",
+        "going",
+        "went"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "present-he-1",
+      "topic": "present-he",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "She ___ football.",
+      "correct": "plays",
+      "options": [
+        "plays",
+        "play",
+        "playing",
+        "played"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "present-he-2",
+      "topic": "present-he",
+      "worldIds": [
+        "school"
+      ],
+      "display": "He ___ to school.",
+      "correct": "goes",
+      "options": [
+        "goes",
+        "go",
+        "going",
+        "went"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "dont-1",
+      "topic": "dont",
+      "worldIds": [
+        "food"
+      ],
+      "display": "I ___ like milk.",
+      "correct": "don't",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "dont-2",
+      "topic": "dont",
+      "worldIds": [
+        "food"
+      ],
+      "display": "He ___ like fish.",
+      "correct": "doesn't",
+      "options": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "can't"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "does-1",
+      "topic": "does",
+      "worldIds": [
+        "food"
+      ],
+      "display": "___ she like pizza?",
+      "correct": "Does",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "does-2",
+      "topic": "does",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "___ they play football?",
+      "correct": "Do",
+      "options": [
+        "Do",
+        "Does",
+        "Is",
+        "Has"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "continuous-1",
+      "topic": "continuous",
+      "worldIds": [
+        "school"
+      ],
+      "display": "She is ___ a book.",
+      "correct": "reading",
+      "options": [
+        "reading",
+        "read",
+        "reads",
+        "reader"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "continuous-2",
+      "topic": "continuous",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "They are ___ football.",
+      "correct": "playing",
+      "options": [
+        "playing",
+        "play",
+        "plays",
+        "played"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "doing-1",
+      "topic": "doing",
+      "worldIds": [
+        "school"
+      ],
+      "display": "What ___ you doing?",
+      "correct": "are",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "doing-2",
+      "topic": "doing",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "I am ___. (biegam teraz)",
+      "correct": "running",
+      "options": [
+        "running",
+        "run",
+        "runs",
+        "ran"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "how-many-1",
+      "topic": "how-many",
+      "worldIds": [
+        "food"
+      ],
+      "display": "___ many apples are there?",
+      "correct": "How",
+      "options": [
+        "How",
+        "What",
+        "Who",
+        "Where"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "how-many-2",
+      "topic": "how-many",
+      "worldIds": [
+        "underwater"
+      ],
+      "display": "How ___ water is there?",
+      "correct": "much",
+      "options": [
+        "much",
+        "many",
+        "more",
+        "most"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "whose-1",
+      "topic": "whose",
+      "worldIds": [
+        "school"
+      ],
+      "display": "___ bag is this?",
+      "correct": "Whose",
+      "options": [
+        "Whose",
+        "Who",
+        "What",
+        "Where"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    },
+    {
+      "id": "whose-2",
+      "topic": "whose",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "This is Tom___ bike.",
+      "correct": "'s",
+      "options": [
+        "'s",
+        "s'",
+        "es",
+        "s"
+      ],
+      "hint": "Przeczytaj całe zdanie i wybierz odpowiednią formę."
+    }
+  ]
+}
