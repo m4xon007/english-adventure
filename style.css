@@ -43,3 +43,6 @@
 
 /* v2.5 — Teacher Journal and skill badges */
 .teacher-panels,.teacher-topic-grid,.skill-badge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}.teacher-journal .subtle{padding:14px;border-radius:12px}.teacher-log{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px;border-bottom:1px solid #e6deef}.skill-badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;border:1px solid #dccce4;border-radius:16px;padding:16px;background:#fff9ed}.skill-badge span{font-size:38px}.skill-badge small{color:#655b70}
+
+/* v2.6 — Owl lesson plan */
+.owl-plan{max-width:950px;margin:auto}.owl-plan-hero{display:flex;gap:18px;align-items:flex-start;background:#fff5da;border:2px solid #e6d49d;border-radius:20px;padding:20px;margin:18px 0}.owl-plan-emoji{font-size:52px;line-height:1}.owl-plan-hero h2{margin:8px 0}.owl-plan-list{display:grid;gap:10px}.owl-plan-row{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid #ddd3ed;border-radius:12px;padding:14px}.owl-plan-row p{margin:6px 0}@media(max-width:580px){.owl-plan-hero{flex-direction:column}.owl-plan-row{align-items:flex-start;flex-direction:column}}
