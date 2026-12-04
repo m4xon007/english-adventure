@@ -40,3 +40,6 @@
 
 /* v2.4 – RPG learning */
 .rpg-bag{padding:16px;border:1px solid #d5cdec;border-radius:16px;margin:12px 0;background:rgba(245,239,255,.55)}.rpg-bag-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}.rpg-bag-item{display:flex;flex-direction:column;gap:6px;border:1px solid #ded5ee;border-radius:12px;padding:12px;background:#fff}.rpg-bag-item .rpg-icon{font-size:30px}.rpg-mini-controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}.owl-comment{padding:10px 14px;border:1px solid #dacbeb;border-radius:14px;background:#faf5ff;margin:8px 0;color:#3b2959}.owl-intro{max-width:680px;margin:24px auto}.owl-intro .button{margin:8px}
+
+/* v2.5 — Teacher Journal and skill badges */
+.teacher-panels,.teacher-topic-grid,.skill-badge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:12px 0}.teacher-journal .subtle{padding:14px;border-radius:12px}.teacher-log{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px;border-bottom:1px solid #e6deef}.skill-badge{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;border:1px solid #dccce4;border-radius:16px;padding:16px;background:#fff9ed}.skill-badge span{font-size:38px}.skill-badge small{color:#655b70}
