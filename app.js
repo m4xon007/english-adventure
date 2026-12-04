@@ -1,5 +1,5 @@
 /* English Adventure – Misja 25 | Offline, zero external services | v1.2.0 */
-const APP_VERSION='2.1.0';
+const APP_VERSION='2.2.0';
 let WORLD=[
 {id:'forest',name:'Magiczny Las',emoji:'🌳',desc:'Zwierzęta i przyroda'},
 {id:'food',name:'Smakowita Wioska',emoji:'🍓',desc:'Jedzenie i smaki'},
@@ -18,8 +18,10 @@ const GRAMMAR_STATES=['locked','learning','review','mastered'];
 let GRAMMAR_EXERCISES=[];
 let CONTEXT_EXERCISES=[];
 function grammarQuestion(e,status,base){
- const type=(status==='learning'||(status==='review'&&Math.random()<0.65)||(status==='mastered'&&Math.random()<0.25))?'grammar-choice':'grammar-type';
- return {id:uuid(),wordId:base.wordId,topicId:e.topic,exerciseId:e.id,type,options:type==='grammar-choice'?shuffle(e.options):[],correct:e.correct,prompt:type==='grammar-type'?'Uzupełnij lukę samodzielnie':'Wybierz słowo pasujące do zdania',display:e.display,hint:e.hint||'Przeczytaj uważnie całe zdanie.',attempts:0,usedHint:false,finished:false,hiddenOptions:[]};
+ const type=status==='learning'||(status==='review'&&Math.random()<0.55)||(status==='mastered'&&Math.random()<0.25)?'grammar-choice':'grammar-type';
+ const canTopic=e.topic==='can'||e.topic==='can-q';
+ const hint=canTopic?(e.hint||'Can oznacza „potrafię” lub „mogę”, a can’t — „nie potrafię” lub „nie mogę”.'):e.hint||'Przeczytaj uważnie całe zdanie.';
+ return {id:uuid(),wordId:base.wordId,topicId:e.topic,exerciseId:e.id,type,options:type==='grammar-choice'?shuffle(e.options):[],correct:e.correct,prompt:canTopic?(type==='grammar-type'?'✏️ CAN / CAN’T — uzupełnij zdanie bez podpowiedzi':'✨ CAN / CAN’T — wybierz właściwą formę'):(type==='grammar-type'?'Uzupełnij lukę samodzielnie':'Wybierz słowo pasujące do zdania'),display:e.display,hint,attempts:0,usedHint:false,finished:false,hiddenOptions:[]};
 }
 function addContextQuestions(questions,p,world,stage){
  if(p.grade<2)return questions;
@@ -143,7 +145,8 @@ function weightedGrammarExamples(p,active,world){
  const used=new Set();
  const ranked=GRAMMAR_EXERCISES.filter(e=>active.includes(e.topic)).map(e=>{
   const stat=p.grammarExerciseStats?.[e.id]||null,topic=p.grammarStats?.[e.topic]||null;
-  const priority=(e.worldIds.includes(world)?7:2)+weaknessPriority(stat)+(topic&&topic.seen>0&&topic.first/topic.seen<.7?3:0);
+  const status=grammarStatus(p,e.topic);
+  const priority=(e.worldIds.includes(world)?7:2)+weaknessPriority(stat)+(topic&&topic.seen>0&&topic.first/topic.seen<.7?3:0)+(status==='learning'?4:status==='review'?2:0);
   return {e,priority,roll:Math.random()};
  }).sort((a,b)=>b.priority-a.priority||a.roll-b.roll);
  return ranked.filter(x=>{if(used.has(x.e.id))return false;used.add(x.e.id);return true}).map(x=>x.e);

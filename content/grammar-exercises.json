@@ -1618,6 +1618,358 @@
         "s"
       ],
       "hint": "Przeczytaj całe zdanie i sprawdź, jaka forma pasuje do kontekstu."
+    },
+    {
+      "id": "can-6",
+      "topic": "can",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "A cat ___ climb trees. (potrafi)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Użyj can, gdy zwierzę coś potrafi."
+    },
+    {
+      "id": "can-7",
+      "topic": "can",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "An elephant ___ fly. (nie potrafi)",
+      "correct": "can't",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Użyj can't, gdy zwierzę czegoś nie potrafi."
+    },
+    {
+      "id": "can-8",
+      "topic": "can",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "I ___ run fast. (nie potrafię)",
+      "correct": "can't",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Zwróć uwagę na przeczenie w nawiasie."
+    },
+    {
+      "id": "can-9",
+      "topic": "can",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "We ___ play football. (potrafimy)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Po we używamy can lub can't bez dodatkowej końcówki."
+    },
+    {
+      "id": "can-10",
+      "topic": "can",
+      "worldIds": [
+        "space"
+      ],
+      "display": "An astronaut ___ travel into space. (może)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Can opisuje możliwość lub umiejętność."
+    },
+    {
+      "id": "can-11",
+      "topic": "can",
+      "worldIds": [
+        "underwater"
+      ],
+      "display": "A shark ___ breathe on land like a human. (nie potrafi)",
+      "correct": "can't",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "To czynność, której rekin nie potrafi wykonać."
+    },
+    {
+      "id": "can-12",
+      "topic": "can",
+      "worldIds": [
+        "ice"
+      ],
+      "display": "A polar bear ___ swim. (potrafi)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Zwierzę potrafi pływać."
+    },
+    {
+      "id": "can-13",
+      "topic": "can",
+      "worldIds": [
+        "robots"
+      ],
+      "display": "My robot ___ cook dinner. (nie potrafi)",
+      "correct": "can't",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "W nawiasie jest przeczenie."
+    },
+    {
+      "id": "can-14",
+      "topic": "can",
+      "worldIds": [
+        "city"
+      ],
+      "display": "I ___ cross the street when the light is red. (nie wolno)",
+      "correct": "can't",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Can oznacza też pozwolenie, can't — zakaz."
+    },
+    {
+      "id": "can-15",
+      "topic": "can",
+      "worldIds": [
+        "city"
+      ],
+      "display": "You ___ take the bus to school. (możesz)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Tutaj can oznacza możliwość."
+    },
+    {
+      "id": "can-16",
+      "topic": "can",
+      "worldIds": [
+        "dragon"
+      ],
+      "display": "The dragon ___ breathe fire. (potrafi)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Potrafi coś zrobić — użyj can."
+    },
+    {
+      "id": "can-17",
+      "topic": "can",
+      "worldIds": [
+        "home"
+      ],
+      "display": "My little brother ___ drive a car. (nie potrafi)",
+      "correct": "can't",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "To coś, czego małe dziecko nie potrafi."
+    },
+    {
+      "id": "can-18",
+      "topic": "can",
+      "worldIds": [
+        "weather"
+      ],
+      "display": "We ___ see the stars when the sky is clear. (możemy)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Can opisuje możliwość zobaczenia gwiazd."
+    },
+    {
+      "id": "can-19",
+      "topic": "can",
+      "worldIds": [
+        "school"
+      ],
+      "display": "You ___ use a pencil in this exercise. (możesz)",
+      "correct": "can",
+      "options": [
+        "can",
+        "can't",
+        "has",
+        "is"
+      ],
+      "hint": "Can może wyrażać pozwolenie."
+    },
+    {
+      "id": "can-q-5",
+      "topic": "can-q",
+      "worldIds": [
+        "sports"
+      ],
+      "display": "___ you swim?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Pytanie o umiejętność zaczynamy od Can."
+    },
+    {
+      "id": "can-q-6",
+      "topic": "can-q",
+      "worldIds": [
+        "forest"
+      ],
+      "display": "___ a bird fly?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Can + osoba lub zwierzę + czasownik."
+    },
+    {
+      "id": "can-q-7",
+      "topic": "can-q",
+      "worldIds": [
+        "home"
+      ],
+      "display": "___ your sister cook?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Pytamy o umiejętność; rozpocznij od Can."
+    },
+    {
+      "id": "can-q-8",
+      "topic": "can-q",
+      "worldIds": [
+        "space"
+      ],
+      "display": "___ an astronaut walk on the Moon?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Szyk pytania: Can + podmiot + czasownik."
+    },
+    {
+      "id": "can-q-9",
+      "topic": "can-q",
+      "worldIds": [
+        "school"
+      ],
+      "display": "___ I open the window, please?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Can I ...? służy do pytania o pozwolenie."
+    },
+    {
+      "id": "can-q-10",
+      "topic": "can-q",
+      "worldIds": [
+        "city"
+      ],
+      "display": "___ we take the bus?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Can we ...? pyta o możliwość."
+    },
+    {
+      "id": "can-q-11",
+      "topic": "can-q",
+      "worldIds": [
+        "dragon"
+      ],
+      "display": "___ the dragon fly?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "W pytaniu Can występuje na początku."
+    },
+    {
+      "id": "can-q-12",
+      "topic": "can-q",
+      "worldIds": [
+        "weather"
+      ],
+      "display": "___ we play outside today?",
+      "correct": "Can",
+      "options": [
+        "Can",
+        "Do",
+        "Is",
+        "Have"
+      ],
+      "hint": "Użyj Can, gdy pytasz o możliwość."
     }
   ]
 }
