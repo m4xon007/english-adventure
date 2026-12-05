@@ -412,14 +412,16 @@ function layout(content){app.innerHTML=header()+content+`<div class="footer">�
 /* v2.7 — world stories and optional known-word rescue puzzles */
 let storyWorld=null,puzzleState=null;
 const STORY_CLUES=['Pierwszy ślad na magicznej ścieżce!','Mapa prowadzi do zaczarowanej bramy.','W oddali słychać głos bohatera.','Wszystkie klucze zebrane! Przyjaciel jest bezpieczny!'];
-const STORY_PAGE_SIZE=6;
+const STORY_PAGE_SIZE=5;
 function worldVocabulary(p,id){
  const words=vocab.filter(w=>w.world===id&&w.grade<=p.grade);
  // Keep the six v2.7.0 prologue words first for compatibility.
  return [...words.filter(w=>/^[a-z]{3,8}$/i.test(w.en)),...words.filter(w=>!/^[a-z]{3,8}$/i.test(w.en))];
 }
 function chapterSizes(total){
- const first=Math.min(12,total),remaining=total-first;
+ // Ten words in the prologue, then three proportional chapters.
+ // Longer realms get more 5-word screens instead of a huge final lesson.
+ const first=Math.min(10,total),remaining=Math.max(0,total-first);
  return [first,...Array.from({length:3},(_,i)=>Math.floor(remaining/3)+(i<remaining%3?1:0))];
 }
 function storyWords(p,id,stage=stageFor(p,id)){
@@ -448,6 +450,7 @@ function openStory(id,replay=false){
  if(st.activeStage!==stage){st.activeStage=stage;st.step=0;st.page=0}
  else if(replay){st.step=0;st.page=0}
  else if(chapterReady(p,id,stage))st.step=3;
+ else if(st.step===3){st.step=1;st.page=0}
  screen='story';save();render();
 }
 function renderStory(){
@@ -747,12 +750,12 @@ function upgradeSavedQuestions(){
  }
 }
 
-function newMission(world){const p=person();if(p.currentMission&&!confirm('Masz niedokończoną misję. Rozpocząć nową?'))return;const focus=world==='focus',quick=world==='quick'||focus,mixed=world==='mixed',worlds=quick||mixed?WORLD.slice(0,unlocked(p)+1).map(w=>w.id):[world];if(!quick&&!mixed){const e=EXPEDITIONS.find(e=>e.worldIds.includes(world));if(!e||!expeditionReady(p,e)||WORLD.findIndex(w=>w.id===world)>unlocked(p))return notify('Najpierw ukończ poprzednią wyprawę')}const stage=quick||mixed?0:Math.min(STAGES.length-1,stageFor(p,world));
+function newMission(world){const p=person();if(p.currentMission&&!confirm('Masz niedokończoną misję. Rozpocząć nową?'))return;const focus=world==='focus',quick=world==='quick'||focus,mixed=world==='mixed',worlds=quick||mixed?WORLD.slice(0,unlocked(p)+1).map(w=>w.id):[world];if(!quick&&!mixed){const e=EXPEDITIONS.find(e=>e.worldIds.includes(world));if(!e||!expeditionReady(p,e)||WORLD.findIndex(w=>w.id===world)>unlocked(p))return notify('Najpierw ukończ poprzednią wyprawę');if(!chapterReady(p,world,stageFor(p,world))){openStory(world);return}}const stage=quick||mixed?0:Math.min(STAGES.length-1,stageFor(p,world));
  const available=vocab.filter(w=>worlds.includes(w.world)&&w.grade<=p.grade);
  const pool=quick||mixed?available:available.filter(w=>!!p.introducedWords?.[w.id]||!!p.wordStats?.[w.id]?.seen);
  const count=quick?10:25;
  if(pool.length<(quick||mixed?count:1))return notify('Najpierw poznaj słówka w opowieści krainy');
- const index=WORLD.findIndex(w=>w.id===world),priorIds=stage===3&&index>0?WORLD.slice(0,index).map(w=>w.id):[];const prevPool=vocab.filter(w=>priorIds.includes(w.world)&&w.grade<=p.grade),recapCount=Math.min(stage===3?(index>=EXPEDITIONS[0].worldIds.length?10:5):0,prevPool.length);const used=new Set(),words=[];for(let i=0;i<recapCount;i++){const w=pickWord(prevPool,used,p);used.add(w.id);words.push(w)}if(focus){for(const w of weakWordsForReview(p,pool.filter(w=>!used.has(w.id)),count-words.length)){used.add(w.id);words.push(w)}}else{for(let i=recapCount;i<count;i++){const w=pickWord(pool,used,p);used.add(w.id);words.push(w)}}const recapIds=new Set(words.slice(0,recapCount).map(w=>w.id));const questions=assignAdvancedQuestions(shuffle(words),p.grade,stage,stage===3?'challenge':effectiveDifficulty(p),world);for(const q of questions)q.isRecap=recapIds.has(q.wordId);includeGrammarQuestions(questions,p,focus?(WORLD.slice(0,unlocked(p)+1).find(w=>GRAMMAR_EXERCISES.some(e=>e.worldIds.includes(w.id)))?.id||'forest'):world,stage);if(!quick&&!mixed&&stage>=1)addContextQuestions(questions,p,world,stage);game={id:uuid(),world,stage,quick,index:0,questions,usedItem:null,hints:3,points:0,correct:0,first:0,second:0,withHint:0,answers:[],recapCount,createdAt:new Date().toISOString()};feedback=null;composing='';wrongChoice='';screen='game';persist();render()}
+ const index=WORLD.findIndex(w=>w.id===world),priorIds=stage===3&&index>0?WORLD.slice(0,index).map(w=>w.id):[];const prevPool=vocab.filter(w=>priorIds.includes(w.world)&&w.grade<=p.grade&&(p.introducedWords?.[w.id]||p.wordStats?.[w.id]?.seen)),recapCount=Math.min(stage===3?(index>=EXPEDITIONS[0].worldIds.length?10:5):0,prevPool.length);const used=new Set(),words=[];for(let i=0;i<recapCount;i++){const w=pickWord(prevPool,used,p);used.add(w.id);words.push(w)}if(focus){for(const w of weakWordsForReview(p,pool.filter(w=>!used.has(w.id)),count-words.length)){used.add(w.id);words.push(w)}}else{for(let i=recapCount;i<count;i++){const w=pickWord(pool,used,p);used.add(w.id);words.push(w)}}const recapIds=new Set(words.slice(0,recapCount).map(w=>w.id));const questions=assignAdvancedQuestions(shuffle(words),p.grade,stage,stage===3?'challenge':effectiveDifficulty(p),world);for(const q of questions)q.isRecap=recapIds.has(q.wordId);includeGrammarQuestions(questions,p,focus?(WORLD.slice(0,unlocked(p)+1).find(w=>GRAMMAR_EXERCISES.some(e=>e.worldIds.includes(w.id)))?.id||'forest'):world,stage);if(!quick&&!mixed&&stage>=1)addContextQuestions(questions,p,world,stage);game={id:uuid(),world,stage,quick,index:0,questions,usedItem:null,hints:3,points:0,correct:0,first:0,second:0,withHint:0,answers:[],recapCount,createdAt:new Date().toISOString()};feedback=null;composing='';wrongChoice='';screen='game';persist();render()}
 function current(){return game?.questions[game.index]}
 function sentenceSlots(q){if(!Array.isArray(q.sentenceSlots)||q.sentenceSlots.length!==q.options.length)q.sentenceSlots=Array(q.options.length).fill(null);q.sentenceFixed||=[];q.sentenceHintCount||=0;return q.sentenceSlots;}
 function fillSentenceHint(q){if(q.sentenceHintCount>=3)return false;const slots=sentenceSlots(q),tokens=q.correct.match(/[\p{L}']+|[.,!?]/gu)||[];const priority=[0,tokens.findIndex(t=>/^(can|can't|am|is|are|has|have|do|does)$/i.test(t)),...tokens.map((_,i)=>i)].filter((i,k,a)=>i>=0&&a.indexOf(i)===k);const target=priority.find(i=>!q.sentenceFixed.includes(i));if(target===undefined)return false;const option=q.options.findIndex((t,i)=>t===tokens[target]&&!slots.some((n,j)=>j!==target&&n===i&&q.sentenceFixed.includes(j)));if(option<0)return false;for(let i=0;i<slots.length;i++)if(i!==target&&slots[i]===option&&!q.sentenceFixed.includes(i))slots[i]=null;slots[target]=option;q.sentenceFixed.push(target);q.sentenceHintCount++;q.usedHint=true;return true;}
