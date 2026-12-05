@@ -46,3 +46,6 @@
 
 /* v2.6 — Owl lesson plan */
 .owl-plan{max-width:950px;margin:auto}.owl-plan-hero{display:flex;gap:18px;align-items:flex-start;background:#fff5da;border:2px solid #e6d49d;border-radius:20px;padding:20px;margin:18px 0}.owl-plan-emoji{font-size:52px;line-height:1}.owl-plan-hero h2{margin:8px 0}.owl-plan-list{display:grid;gap:10px}.owl-plan-row{display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid #ddd3ed;border-radius:12px;padding:14px}.owl-plan-row p{margin:6px 0}@media(max-width:580px){.owl-plan-hero{flex-direction:column}.owl-plan-row{align-items:flex-start;flex-direction:column}}
+
+/* v2.6.1 – recovery and safe import */
+.recovery-screen{max-width:780px;margin:36px auto}.recovery-screen .actions{gap:12px;flex-wrap:wrap}.recovery-screen h1{margin-top:0}

@@ -179,3 +179,11 @@ Każda kraina ma cztery etapy: Odkrywca (18/25), Ekspert (21/25), Mistrz Krainy 
 - Tematy trudniejsze i te, które wymagają powtórki, mają pierwszeństwo. Jeśli wszystkie były dziś ćwiczone, Sówka nie udaje pilnej konieczności nauki.
 - Ręczny wybór dowolnego dozwolonego tematu, bez zmieniania planu rodzica; mini-lekcja trwa maksymalnie sześć pytań, nie generuje dodatkowych minut i respektuje zasady naklejek.
 - Widok dostępny z mapy wypraw, listy wypraw i panelu rodzica. Dane pochodzą z lokalnego Dziennika Sówki.
+
+
+## v2.6.1 — stabilizacja danych i oceniania
+- Uszkodzony zapis lokalny otwiera ekran odzyskiwania, bez nadpisywania profili. Kopię surowych danych można pobrać przed dobrowolnym resetem lub importem.
+- Import i odczyt stanu walidują strukturę profili i liczbowe pola wyników. Import działa transakcyjnie; nieudany zapis przywraca poprzedni stan w pamięci.
+- Service Worker usuwa tylko cache należące do English Adventure; przy niedostępnym JSON offline nie podstawia dokumentu HTML.
+- Wyjaśnienie Sówki pozostaje darmowe punktowo, ale odpowiedź po otwarciu wyjaśnienia nie liczy się do warunku „za pierwszym razem” i samodzielnych powtórek.
+- Dziennik Sówki zapisuje identyfikatory ćwiczeń, aby algorytm rotacji mógł unikać natychmiastowych powtórek.

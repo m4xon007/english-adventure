@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
-  "released": "2026-12-04",
-  "notes": "Plan Nauki Sówki: rekomendacje na podstawie samodzielności, błędów i przerw między ćwiczeniami oraz ręczny wybór tematu."
+  "version": "2.6.1",
+  "released": "2026-12-05",
+  "notes": "Bezpieczne odzyskiwanie zapisu, walidacja importu, poprawka SW offline, spójne liczenie samodzielności i historia ćwiczeń."
 }
