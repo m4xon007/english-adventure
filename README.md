@@ -202,3 +202,11 @@ Uruchom lokalnie: `node --test tests/*.test.cjs`. Workflow GitHub Actions urucha
 - Polskie znaczenia wszystkich 171 zdań do rozsypanek. Stopniowane wsparcie szyku: gotowe słowa, glosariusz zaimków, a potem samodzielność.
 - Stare profile i rozpoczęte misje są zachowane. Dodano możliwość resetu samych ustawień bez usuwania postępów.
 - Testy regresyjne rozszerzone o scenariusze historii, zagadek, ekwipunku i wspomagania nauki.
+
+
+## v2.7.1 — słówka w każdym rozdziale historii
+- Prolog każdego świata wprowadza 10 słówek, w dwóch porcjach po pięć. Następne rozdziały otwierają się po ukończeniu etapów Odkrywca, Ekspert i Mistrz Krainy. Dla większych baz kolejne porcje są nieco dłuższe, ale każda plansza nadal ma maksymalnie pięć słów.
+- Cała baza 25–55 słówek dostępnych dla klasy zostaje przypisana do czterech rozdziałów. Wielki Sprawdzian jest dostępny dopiero po ich poznaniu. Zaliczone słowa wracają w kolejnych ćwiczeniach.
+- Zwykła misja korzysta ze słówek wcześniej wprowadzonych lub ćwiczonych, bez testowania nieznanych wyrazów. Pełne misje zachowują 25 pytań; jeden wyraz może wrócić w różnych typach ćwiczeń.
+- Zapis etapów i nauki zachowuje zgodność ze starszymi profilami; nieukończony sześciowyrazowy prolog z v2.7.0 można dokończyć.
+- Rozszerzone automatyczne testy progresji słownictwa, znajomości materiału i przechodzenia między rozdziałami.
