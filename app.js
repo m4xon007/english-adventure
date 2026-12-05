@@ -137,10 +137,184 @@ const ADVANCED_TYPES=['type-en','sentence-order','spot-typo'];
 function normalizeEnglish(s){return String(s||'').normalize('NFKC').trim().toLocaleLowerCase('en').replace(/\s+/g,' ').replace(/\s+([.,!?])/g,'$1').replace(/[.!?]+$/,'')}
 function sentenceFor(w){const s=SENTENCES[w.en];if(!s||!/_{3,}/.test(s))return null;return s.replace(/_{3,}/,w.en)}
 function makeTypo(word){if(!/^[a-z]{4,}$/i.test(word))return null;const p=word.toLowerCase();for(let i=1;i<p.length-1;i++){if(p[i]!==p[i+1])return p.slice(0,i)+p[i+1]+p[i]+p.slice(i+2)}return null}
+
+// Correct Polish meaning of each sentence-order example; teach meaning before word order.
+const SENTENCE_PL=Object.fromEntries(`butterfly|Kolorowy motyl lata nad kwiatami.
+squirrel|Wiewiórka wspina się na drzewo.
+hedgehog|Mały jeż chowa się pod liśćmi.
+rabbit|Królik ma dwoje długich uszu.
+penguin|Pingwin nie potrafi latać, ale potrafi pływać.
+breakfast|Jem śniadanie każdego ranka przed szkołą.
+sandwich|Mam kanapkę z serem na lunch.
+cucumber|Wkładamy ogórka do sałatki.
+strawberry|Czerwona truskawka jest słodka.
+classroom|W naszej klasie są ławki i tablica.
+homework|Odrabiam lekcje po szkole.
+backpack|Wkładam książki do plecaka.
+kitchen|Gotujemy obiad w kuchni.
+bedroom|Śpię w mojej sypialni.
+mirror|Widzę swoją twarz w lustrze.
+swimming|Chodzę pływać na basen.
+basketball|Odbijamy piłkę, kiedy gramy w koszykówkę.
+windy|Dzisiaj jest wietrznie, więc trzymaj kapelusz!
+umbrella|Weź parasol, bo pada deszcz.
+rainbow|Po deszczu zobaczyliśmy kolorową tęczę.
+airport|Przyjeżdżamy na lotnisko przed lotem.
+ticket|Potrzebujesz biletu, żeby wejść do kina.
+astronaut|Astronauta podróżuje w kosmosie.
+planet|Ziemia jest planetą w naszym Układzie Słonecznym.
+telescope|Oglądamy gwiazdy przez teleskop.
+treasure|Piraci szukają ukrytego skarbu.
+castle|Król mieszka w wielkim zamku.
+brave|Odważny strażak pomaga ludziom.
+different|Te dwa obrazki są różne.
+careful|Zachowaj ostrożność, kiedy przechodzisz przez ulicę.
+sea|Morze wygląda dzisiaj na niebieskie.
+ocean|Ocean jest bardzo duży.
+shark|Rekin szybko pływa.
+whale|Wieloryb jest bardzo dużym zwierzęciem.
+dolphin|Delfin wyskakuje z wody.
+octopus|Ośmiornica ma osiem ramion.
+crab|Krab chodzi po piasku.
+shell|Znalazłam ładną muszelkę na plaży.
+coral|Kolorowy koral rośnie pod wodą.
+wave|Duża fala uderza w skały.
+boat|Podróżujemy małą łódką.
+seal|Foka pływa w morzu.
+submarine|Łódź podwodna porusza się pod wodą.
+diver|Nurek odkrywa ocean.
+reef|Ryby żyją niedaleko rafy.
+pirate|Pirat szuka ukrytego skarbu.
+captain|Kapitan dowodzi załogą.
+sailor|Marynarz pracuje na statku.
+parrot|Papuga siedzi na ramieniu kapitana.
+map|Mapa pokazuje drogę na wyspę.
+compass|Kompas pomaga nam znaleźć północ.
+chest|Skrzynia jest pełna złotych monet.
+flag|Flaga powiewa nad statkiem.
+rope|Lina jest długa i mocna.
+sail|Biały żagiel łapie wiatr.
+deck|Pokład jest mokry po burzy.
+bridge|Przechodzimy przez most nad rzeką.
+cave|Jaskinia jest ciemna i zimna.
+key|Klucz otwiera skrzynię ze skarbem.
+cannon|Armata stoi na statku.
+barrel|Beczka jest pełna wody.
+volcano|Wulkan jest bardzo wysoki.
+lava|Gorąca lawa spływa z góry.
+smoke|Szary dym unosi się ku niebu.
+rock|Duży głaz blokuje ścieżkę.
+jungle|Dżungla jest pełna zwierząt.
+vine|Długie pnącze zwisa z drzewa.
+monkey|Małpa skacze między drzewami.
+snake|Wąż chowa się w trawie.
+tiger|Tygrys porusza się cicho.
+waterfall|Wodospad jest bardzo głośny.
+path|Idziemy ścieżką przez las.
+crater|Krater znajduje się na szczycie wulkanu.
+valley|Dolina leży między dwiema górami.
+branch|Ptak siedzi na gałęzi.
+shelter|Przed burzą znajdujemy bezpieczne schronienie.
+leaf|Zielony liść spada z drzewa.
+hill|Wspinamy się na wzgórze rano.
+robot|Robot pomaga nam w domu.
+computer|Używam komputera do odrabiania lekcji.
+tablet|Ona gra na swoim tablecie.
+phone|Mój telefon leży na stole.
+screen|Ekran pokazuje obrazek.
+button|Naciśnij zielony przycisk, aby zacząć.
+keyboard|Klawiatura ma wiele liter.
+camera|Mój aparat robi dobre zdjęcia.
+photo|Robimy zdjęcie naszej rodziny.
+video|Oglądam dziś zabawny film.
+music|Muzyka jest głośna.
+light|Włącz światło w pokoju.
+lamp|Lampa stoi obok mojego łóżka.
+battery|Bateria jest prawie pusta.
+clock|Zegar pokazuje godzinę.
+shop|Sklep otwiera się o dziewiątej.
+street|Ostrożnie przechodzimy przez ulicę.
+traffic|Ruch uliczny jest duży rano.
+train|Pociąg przyjeżdża na stację.
+machine|Maszyna robi zabawki.
+electric|To jest samochód elektryczny.
+cable|Kabel łączy dwa urządzenia.
+charger|Potrzebuję ładowarki do tabletu.
+headphones|Moje słuchawki leżą na biurku.
+printer|Drukarka drukuje nasze zadanie domowe.
+message|Wysyłam wiadomość do przyjaciela.
+factory|Fabryka produkuje nowe maszyny.
+invent|Ludzie wymyślają przydatne rzeczy.
+technology|Nowoczesna technologia zmienia nasze życie.
+sensor|Czujnik wykrywa ruch.
+snow|Śnieg pokrywa ziemię.
+ice|Lód jest bardzo śliski.
+winter|Zimą nosimy ciepłe ubrania.
+frost|Biały szron pokrywa trawę.
+wind|Wiatr wieje między drzewami.
+cloud|Szara chmura zasłania słońce.
+sky|Niebo jest dziś niebieskie.
+storm|Zbliża się wielka burza.
+lake|Jezioro zamarza zimą.
+bear|Niedźwiedź śpi w swojej jaskini.
+fox|Rudy lis biegnie przez las.
+coat|Mój płaszcz jest ciepły i gruby.
+jacket|Załóż kurtkę przed wyjściem.
+hat|Mój kapelusz ogrzewa mi głowę.
+scarf|Ona nosi żółty szalik.
+gloves|Noszę rękawiczki, żeby ogrzać dłonie.
+boots|Moje buty są pokryte śniegiem.
+socks|Moje skarpetki są ciepłe i suche.
+sledge|Zjeżdżamy sankami ze wzgórza.
+ski|Chcę jeździć na nartach w górach.
+skate|Możemy jeździć na łyżwach po zamarzniętym jeziorze.
+snowman|Bałwan ma nos z marchewki.
+snowflake|Płatek śniegu spada na moją rękawiczkę.
+icicle|Sopel zwisa z dachu.
+mittens|Moje rękawiczki są czerwone i miękkie.
+footprint|Widzę ślad stopy na śniegu.
+snowball|On rzuca śnieżką w kolegę.
+glacier|Lodowiec jest ogromną masą lodu.
+temperature|Temperatura jest poniżej zera.
+forecast|Prognoza pogody mówi, że będzie padał śnieg.
+temple|Stara świątynia stoi na wzgórzu.
+tower|Wieża jest wysoka i mocna.
+wall|Ściana jest zrobiona z kamienia.
+stairs|Wchodzimy po schodach na wieżę.
+room|Pokój jest ciemny i cichy.
+lock|Zamek trudno otworzyć.
+box|Pudełko zawiera małą wskazówkę.
+letter|Ona czyta tajemniczy list.
+picture|Obraz wisi na ścianie.
+torch|Używamy latarki w ciemności.
+candle|Świeca oświetla pokój.
+shadow|Długi cień przesuwa się po podłodze.
+stone|Kamień ma dziwny symbol.
+secret|Sekret jest ukryty w książce.
+clue|Mała wskazówka pomaga nam rozwiązać zagadkę.
+puzzle|Ta łamigłówka jest trudna.
+riddle|Zagadka ma sprytną odpowiedź.
+answer|Odpowiedź jest zapisana na ścianie.
+question|Znam pytanie, ale nie znam odpowiedzi.
+entrance|Wejście znajduje się za posągiem.
+exit|Znajdź wyjście, zanim zrobi się ciemno.
+passage|Wąskie przejście prowadzi do innego pokoju.
+statue|Posąg jest zrobiony z kamienia.
+ancient|Ten dawny budynek jest bardzo stary.
+pattern|Wzór ma trzy kolory.
+symbol|Ten symbol oznacza niebezpieczeństwo.
+mystery|Chcemy rozwiązać tę tajemnicę.
+artifact|Artefakt jest przechowywany w muzeum.
+knowledge|Czytanie daje nam nową wiedzę.
+wisdom|Stara sowa dzieli się swoją mądrością.
+sequence|Uzupełnij ciąg liczb.
+challenge|To wyzwanie nie jest łatwe.
+achievement|Ukończenie misji to wielkie osiągnięcie.`.trim().split('\n').map(line=>{const i=line.indexOf('|');return [line.slice(0,i),line.slice(i+1)]}));
+const SENTENCE_GLOSSARY={i:'ja',you:'ty/wy',we:'my',they:'oni/one',he:'on',she:'ona',it:'ono/to',a:'jakiś',an:'jakiś',the:'ten/ta/to',is:'jest',are:'są',am:'jestem',can:'potrafi/mogę',have:'mam/mamy',has:'ma',do:'robić',does:'robi',my:'mój',your:'twój',our:'nasz',in:'w',on:'na',under:'pod',to:'do',and:'i',with:'z'};
 function makeAdvancedQuestion(w,type){
  if(type==='type-en')return {id:uuid(),wordId:w.id,type,options:[],correct:w.en,prompt:'Wpisz angielskie słowo samodzielnie',display:w.pl,hint:'Pierwsze dwie litery: '+w.en.slice(0,2).toUpperCase(),attempts:0,usedHint:false,finished:false};
  const sentence=sentenceFor(w);if(!sentence)return null;
- if(type==='sentence-order'){const tokens=sentence.match(/[\p{L}']+|[.,!?]/gu)||[];if(tokens.length<4||tokens.length>15)return null;return {id:uuid(),wordId:w.id,type,options:shuffle(tokens),correct:sentence,prompt:'Ułóż całe zdanie w poprawnej kolejności',display:'Słowo kluczowe: '+w.pl,hint:'Wstaw odpowiednie słowo.',attempts:0,usedHint:false,finished:false,sentenceSlots:Array(tokens.length).fill(null),sentenceFixed:[],sentenceHintCount:0};}
+ if(type==='sentence-order'){const tokens=sentence.match(/[\p{L}']+|[.,!?]/gu)||[];if(tokens.length<4||tokens.length>15)return null;return {id:uuid(),wordId:w.id,type,options:shuffle(tokens),correct:sentence,prompt:'Ułóż całe zdanie w poprawnej kolejności',display:SENTENCE_PL[w.en]||('Zdanie o: '+w.pl),hint:'Wstaw odpowiednie słowo.',attempts:0,usedHint:false,finished:false,sentenceSlots:Array(tokens.length).fill(null),sentenceFixed:[],sentenceHintCount:0};}
  if(type==='spot-typo'){const typo=makeTypo(w.en);if(!typo)return null;const wrongSentence=sentence.replace(new RegExp('\\b'+w.en+'\\b','i'),typo);const tokens=(wrongSentence.match(/[\p{L}']+/gu)||[]);if(tokens.length<4)return null;const options=[typo,...shuffle([...new Set(tokens.filter(t=>t.toLowerCase()!==typo.toLowerCase()&&t.length>2))]).slice(0,3)];if(options.length<3)return null;return {id:uuid(),wordId:w.id,type,options:shuffle(options),correct:typo,prompt:'Które słowo jest zapisane z błędem?',display:wrongSentence,hint:'Błędne słowo ma '+typo.length+' liter',attempts:0,usedHint:false,finished:false};}
  return null;
 }
@@ -149,7 +323,7 @@ function assignAdvancedQuestions(words,grade,stage,difficulty,worldId){
  const questions=words.map((w,i)=>createQuestion(w,grade,i,stage,difficulty));
  const eligible=shuffle(words.map((w,i)=>({w,i})));
  const picked=new Set();
- const choose=(type,count)=>{for(const {w,i} of eligible){if(count<=0)break;if(picked.has(i))continue;const q=makeAdvancedQuestion(w,type);if(q){questions[i]=q;picked.add(i);count--}}};
+ const choose=(type,count)=>{for(const {w,i} of eligible){if(count<=0)break;if(picked.has(i))continue;if(['type-en','spot-typo'].includes(type)&&!person()?.wordStats?.[w.id]?.seen&&!person()?.introducedWords?.[w.id])continue;const q=makeAdvancedQuestion(w,type);if(q){questions[i]=q;picked.add(i);count--}}};
  choose('spot-typo',quota.typo);choose('sentence-order',quota.sentence);choose('type-en',quota.typed);
  return questions;
 }
@@ -465,7 +639,8 @@ function answerPool(w,grade=3){return unique(vocab.filter(x=>x.world===w.world&&
 function usablePictures(w,grade){return unique(answerPool(w,grade).filter(x=>PIC[x.en]&&PIC[x.en]!==PIC[w.en]),x=>PIC[x.en])}
 function createQuestion(w,grade,index,stage=0,difficulty='normal'){
  const candidates=answerPool(w,grade),pics=usablePictures(w,grade).filter(x=>!AMBIGUOUS_PICTURES.has(x.en));
- let types=TASKS.filter(t=>!(t==='sentence'&&(grade<2||!SENTENCES[w.en]))
+ const known=!!person()?.wordStats?.[w.id]?.seen||!!person()?.introducedWords?.[w.id];
+ let types=TASKS.filter(t=>(known||['en-pl','listen','image-en','en-image'].includes(t))&&!(t==='sentence'&&(grade<2||!SENTENCES[w.en]))
   &&!(t==='image-en'&&(!PIC[w.en]||AMBIGUOUS_PICTURES.has(w.en)||pics.length<3))
   &&!(t==='en-image'&&(!PIC[w.en]||AMBIGUOUS_PICTURES.has(w.en)||pics.length<3))
   &&!(t==='listen'&&!('speechSynthesis' in window))
@@ -534,8 +709,38 @@ function clearSentenceChoices(q){const slots=sentenceSlots(q);for(let i=0;i<slot
 function sentenceSelect(q,i){const slots=sentenceSlots(q);if(!Number.isInteger(i)||i<0||i>=q.options.length||slots.includes(i))return false;const k=slots.findIndex((v,j)=>v===null&&!q.sentenceFixed.includes(j));if(k<0)return false;slots[k]=i;return true;}
 function grammarLesson(q){return GRAMMAR_LESSONS[q.topicId]||['Przeczytaj zdanie powoli i znajdź wskazówkę.','Spróbuj powiedzieć zdanie na głos.'];}
 function toggleGrammarExplanation(){const q=current();if(!q?.topicId||q.finished)return;q.explanationOpen=!q.explanationOpen;if(q.explanationOpen)q.explanationUsed=true;persist();renderGame();}
-function renderGame(){const p=person(),q=current();if(!q){screen='result';render();return}if(lessonNeeded(p,q)){const topic=GRAMMAR.find(t=>t[0]===q.topicId),lesson=grammarLesson(q);layout(`<section class="panel owl-intro"><div class="kicker">🦉 Sówka Mądralinka • Mini-lekcja</div><h1>${esc(topic?.[1]||'Nowa umiejętność')}</h1><p>${esc(owlComment('lesson'))}</p><p><strong>Zapamiętaj:</strong> ${esc(lesson[0])}</p><div class="grammar-lesson"><strong>Przykład:</strong> ${esc(lesson[1])}</div><p class="muted">Teraz spróbujemy razem. Możesz zawsze wrócić po pomoc.</p><button class="button" data-action="intro-done">✨ Rozumiem, spróbujmy!</button><button class="button secondary" data-action="leave">Wróć później</button></section>`);return}const w=vocab.find(v=>v.id===q.wordId);const name=game.mini?'🦉 Krótka lekcja':game.quick?'Rozgrzewka':game.world==='mixed'?'Wielka Przygoda':WORLD.find(v=>v.id===game.world)?.name+' • '+STAGES[game.stage||0].title;let display=`<div class="target">${esc(q.display)}</div>`;if(q.type==='image-en')display=`<div class="question-art">${esc(q.display)}</div>`;if(q.type==='listen')display='<div class="target">🎧</div>';if(q.contextId)display='<div class="context-story">'+esc(q.display).replaceAll('\n','<br>')+'</div>';const translation=q.type==='missing'?`<div class="translation">(po polsku: ${esc(w.pl)})</div>`:'';let answers='';if(q.type==='type-en'||q.type==='grammar-type'){answers=`<div class="typed-answer"><label for="typed-word">Wpisz odpowiedź:</label><input id="typed-word" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" placeholder="Napisz po angielsku..." ${q.finished?'disabled':''}><button class="button" data-action="check-typed" ${q.finished?'disabled':''}>Sprawdź ✓</button></div>`}else if(q.type==='sentence-order'){const slots=sentenceSlots(q),fixed=q.sentenceFixed||[];answers=`<div class="sentence-slot-grid">${slots.map((index,i)=>`<div class="sentence-slot ${fixed.includes(i)?'fixed':''}">${index===null?'· · ·':esc(q.options[index])}</div>`).join('')}</div><div class="word-tokens">${q.options.map((token,i)=>`<button class="letter word-token ${slots.includes(i)?'used':''}" data-action="word-token" data-i="${i}" ${q.finished||slots.includes(i)?'disabled':''}>${esc(token)}</button>`).join('')}</div><div class="actions" style="justify-content:center"><button class="button secondary sm" data-action="clear-letters" ${q.finished?'disabled':''}>↩️ Od nowa</button><button class="button sm" data-action="check-sentence" ${q.finished?'disabled':''}>Sprawdź zdanie ✓</button></div><p class="muted small">💡 Zielone słowa pozostają na swoich miejscach.</p>`}else if(q.type==='order'){const letters=q.options;answers=`<div class="letterresult">${esc((q.fixedPrefix||'')+composing||'· · ·')}</div><div class="letterrow">${letters.map((l,i)=>`<button class="letter ${sequence.includes(i)?'used':''}" data-action="letter" data-i="${i}" ${q.finished||sequence.includes(i)?'disabled':''}>${esc(l)}</button>`).join('')}</div><div class="actions" style="justify-content:center"><button class="button secondary sm" data-action="clear-letters" ${q.finished?'disabled':''}>↩️ Usuń litery</button><button class="button sm" data-action="check-letters" ${q.finished?'disabled':''}>Sprawdź ✓</button></div>`}else{answers=`<div class="answers">${(q.hiddenOptions?.length?q.options.filter(a=>!q.hiddenOptions.includes(a)):q.options).filter((a,i,arr)=>!p.settings.threeChoices||arr.length<=3||a===q.correct||i!==arr.findIndex(x=>x!==q.correct)).map(a=>`<button class="answer ${q.finished&&a===q.correct?'correct':a===wrongChoice?'wrong':''}" data-action="answer" data-value="${esc(a)}" ${q.finished||a===wrongChoice?'disabled':''}>${q.type==='en-image'?`<span style="font-size:44px">${esc(PIC[a]||'❓')}</span>`:esc(a)}</button>`).join('')}</div>`}
-const milestone=q.finished&&(game.index+1)%5===0&&p.settings.celebrations?`<div class="milestone">${esc(p.avatar)} 🎊 Brawo! ${game.index+1} z ${game.questions.length} pytań!</div>`:'';const status=q.finished?(feedback?.success?`<div class="message good">${esc(feedback.text)}<br>+${feedback.points} pkt ${feedback.sticker||'🌟'}</div>`:`<div class="message bad">${esc(feedback?.text||'Poznaj prawidłową odpowiedź!')}<br>Poprawnie: ${q.topicId||q.contextId?esc(q.correct):`${esc(w.en)} — ${esc(w.pl)}`}</div>`):(q.attempts?'<div class="message bad">'+esc(feedback?.text||'Spróbuj jeszcze raz!')+'</div>':'');layout(`<div class="game-shell"><div class="game-top"><span class="pill">${esc(p.avatar)} ${esc(p.name)}</span><span class="pill">⭐ ${game.points} pkt</span><button class="button secondary sm" data-action="leave">✕ Zapisz i wyjdź</button></div><div class="game-panel" style="margin-top:15px"><div class="game-top"><b>${esc(name)}</b><span class="pill">Pytanie ${game.index+1}/${game.questions.length}</span></div><div class="bar"><span style="width:${(game.index+1)/game.questions.length*100}%"></span></div><div class="owl-comment" aria-live="polite">🦉 ${esc(q.finished?(feedback?.success?owlComment('success'):owlComment('mistake')):q.attempts?owlComment('mistake'):'Jestem obok, jeśli potrzebujesz pomocy!')}</div><div class="rpg-mini-controls"><b>🎒 Plecak ${totalItems(p)}/6</b> ${RPG_ITEMS.map(it=>`<button class="button secondary sm" data-action="use-item" data-item="${it.id}" title="${esc(it.description)}" ${game.usedItem||!itemCount(p,it.id)||!eligibleItem(q,it.id)?'disabled':''}>${it.emoji} ×${itemCount(p,it.id)}</button>`).join('')}</div>${q.potionMessage?`<div class="notice">🧪 ${esc(q.potionMessage)}</div>`:''}<div class="game-top"><span class="muted small">${q.attempts===0?'💜💜 2 próby':q.attempts===1?(q.extraAttempt?'💜💜 2 próby':'💜 1 próba'):q.extraAttempt&&q.attempts===2?'💜 1 próba':'Odpowiedź zakończona'}</span><button class="button secondary sm" data-action="hint" ${q.finished||(q.type==='sentence-order'?(q.sentenceHintCount||0)>=3:q.usedHint||game.hints===0)?'disabled':''}>💡 ${q.type==='sentence-order'?'Wstaw słowo ('+(3-(q.sentenceHintCount||0))+')':'Podpowiedź ('+game.hints+')'}</button></div>${q.usedHint&&q.type!=='sentence-order'?`<div class="notice">💡 ${esc(q.hint)}</div>`:''}<div class="question"><div class="kicker">${esc(q.topicId?'Misja gramatyczna':q.contextId?'Dialog lub czytanka':(['en-pl','listen','image-en'].includes(q.type)?'Rozpoznawanie':'Misja słówek'))}</div><h1>${esc(q.prompt)}</h1>${display}${translation}${q.topicId?`<div class="grammar-explain-box"><button class="button secondary sm" data-action="grammar-explain" aria-expanded="${!!q.explanationOpen}" ${q.finished?'disabled':''}>🦉 ${q.explanationOpen?'Schowaj wyjaśnienie':'Sówka, wytłumacz mi!'}</button>${q.explanationOpen?`<div class="grammar-lesson" role="note"><b>🦉 Mała lekcja</b><p>${esc(grammarLesson(q)[0])}</p><p><strong>Przykład:</strong> ${esc(grammarLesson(q)[1])}</p><p>Spróbuj teraz samodzielnie!</p></div>`:''}</div>`:''}${q.topicId?'':q.type==='context-listen'?`<div class="pronunciation"><button class="button secondary speak-btn" data-action="speak-context">🔊 Odtwórz dialog</button></div>`:q.contextId?'':`<div class="pronunciation"><button class="button secondary speak-btn" data-action="speak">🔊 Odtwórz wymowę</button></div>`}</div>${answers}${status}${q.finished&&q.type==='context-listen'?`<div class="context-story"><b>Tekst rozmowy:</b><br>${esc(q.audioText).replaceAll('\n','<br>')}</div>`:''}${milestone}${q.finished?`<div class="actions" style="justify-content:center"><button class="button" data-action="next">${game.index===game.questions.length-1?'🏆 Zobacz wynik':'Następne pytanie →'}</button></div>`:''}</div></div>`)}
+
+function prepareSentence(q,p){
+ if(q.type!=='sentence-order'||q.sentencePrepared||q.finished)return;
+ q.sentencePrepared=true;
+ if(q.sentenceFixed?.length)return;
+ const seen=p.wordStats?.[q.wordId]?.seen||0,level=seen>=8?3:seen>=3?2:1;
+ q.sentenceLevel=level;
+ const words=q.correct.match(/[\p{L}']+|[.,!?]/gu)||[],slots=sentenceSlots(q);
+ const total=level===1?Math.min(words.length-1,Math.ceil(words.length*.6)):level===2?Math.ceil(words.length*.3):0;
+ const order=[...words.keys()].sort((a,b)=>{const aHelp=!!SENTENCE_GLOSSARY[words[a].toLowerCase()],bHelp=!!SENTENCE_GLOSSARY[words[b].toLowerCase()];return Number(bHelp)-Number(aHelp)||a-b});
+ for(const index of order.slice(0,total)){
+  const option=q.options.findIndex((v,i)=>v===words[index]&&!slots.includes(i));
+  if(option>=0){slots[index]=option;q.sentenceFixed.push(index)}
+ }
+ if(q.sentenceFixed.length)q.usedHint=true;
+ persist();
+}
+function teachUnknownWord(){
+ const q=current(),p=person(),w=vocab.find(x=>x.id===q?.wordId);
+ if(!q||q.finished||q.topicId||q.contextId||!w)return;
+ q.learningMode=true;q.usedHint=true;
+ p.introducedWords||={};p.introducedWords[w.id]=date();
+ if(['type-en','order'].includes(q.type)){
+  q.originalType=q.originalType||q.type;q.type='pl-en';q.display=w.pl;q.correct=w.en;
+  q.prompt='🦉 Wybierz nowe słówko, które właśnie poznaliśmy';
+  q.options=shuffle([w.en,...shuffle(answerPool(w,p.grade)).slice(0,3).map(v=>v.en)]);
+ }
+ if(q.type==='sentence-order'){prepareSentence(q,p);fillSentenceHint(q)}
+ persist();renderGame();
+}
+function renderGame(){const p=person(),q=current();if(!q){screen='result';render();return}if(lessonNeeded(p,q)){const topic=GRAMMAR.find(t=>t[0]===q.topicId),lesson=grammarLesson(q);layout(`<section class="panel owl-intro"><div class="kicker">🦉 Sówka Mądralinka • Mini-lekcja</div><h1>${esc(topic?.[1]||'Nowa umiejętność')}</h1><p>${esc(owlComment('lesson'))}</p><p><strong>Zapamiętaj:</strong> ${esc(lesson[0])}</p><div class="grammar-lesson"><strong>Przykład:</strong> ${esc(lesson[1])}</div><p class="muted">Teraz spróbujemy razem. Możesz zawsze wrócić po pomoc.</p><button class="button" data-action="intro-done">✨ Rozumiem, spróbujmy!</button><button class="button secondary" data-action="leave">Wróć później</button></section>`);return}const w=vocab.find(v=>v.id===q.wordId);if(q.type==='sentence-order')prepareSentence(q,p);const name=game.mini?'🦉 Krótka lekcja':game.quick?'Rozgrzewka':game.world==='mixed'?'Wielka Przygoda':WORLD.find(v=>v.id===game.world)?.name+' • '+STAGES[game.stage||0].title;let display=`<div class="target">${esc(q.display)}</div>`;if(q.type==='image-en')display=`<div class="question-art">${esc(q.display)}</div>`;if(q.type==='listen')display='<div class="target">🎧</div>';if(q.contextId)display='<div class="context-story">'+esc(q.display).replaceAll('\n','<br>')+'</div>';const translation=q.type==='sentence-order'?`<div class="translation"><b>🇵🇱 Po polsku:</b> ${esc(q.display)}</div>`:q.type==='missing'?`<div class="translation">(po polsku: ${esc(w.pl)})</div>`:'';let answers='';if(q.type==='type-en'||q.type==='grammar-type'){answers=`<div class="typed-answer"><label for="typed-word">Wpisz odpowiedź:</label><input id="typed-word" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" placeholder="Napisz po angielsku..." ${q.finished?'disabled':''}><button class="button" data-action="check-typed" ${q.finished?'disabled':''}>Sprawdź ✓</button></div>`}else if(q.type==='sentence-order'){const slots=sentenceSlots(q),fixed=q.sentenceFixed||[];answers=`<div class="sentence-slot-grid">${slots.map((index,i)=>`<div class="sentence-slot ${fixed.includes(i)?'fixed':''}">${index===null?'· · ·':esc(q.options[index])}</div>`).join('')}</div><div class="word-tokens">${q.options.map((token,i)=>`<button class="letter word-token ${slots.includes(i)?'used':''}" data-action="word-token" data-i="${i}" ${q.finished||slots.includes(i)?'disabled':''}>${esc(token)}${SENTENCE_GLOSSARY[token.toLowerCase()]?`<small>${esc(SENTENCE_GLOSSARY[token.toLowerCase()])}</small>`:''}</button>`).join('')}</div><div class="actions" style="justify-content:center"><button class="button secondary sm" data-action="clear-letters" ${q.finished?'disabled':''}>↩️ Od nowa</button><button class="button sm" data-action="check-sentence" ${q.finished?'disabled':''}>Sprawdź zdanie ✓</button></div><p class="muted small">💡 Zielone słowa to pomoc Sówki. Słowa I, you, we, they mają małe polskie wyjaśnienia.</p>`}else if(q.type==='order'){const letters=q.options;answers=`<div class="letterresult">${esc((q.fixedPrefix||'')+composing||'· · ·')}</div><div class="letterrow">${letters.map((l,i)=>`<button class="letter ${sequence.includes(i)?'used':''}" data-action="letter" data-i="${i}" ${q.finished||sequence.includes(i)?'disabled':''}>${esc(l)}</button>`).join('')}</div><div class="actions" style="justify-content:center"><button class="button secondary sm" data-action="clear-letters" ${q.finished?'disabled':''}>↩️ Usuń litery</button><button class="button sm" data-action="check-letters" ${q.finished?'disabled':''}>Sprawdź ✓</button></div>`}else{answers=`<div class="answers">${(q.hiddenOptions?.length?q.options.filter(a=>!q.hiddenOptions.includes(a)):q.options).filter((a,i,arr)=>!p.settings.threeChoices||arr.length<=3||a===q.correct||i!==arr.findIndex(x=>x!==q.correct)).map(a=>`<button class="answer ${q.finished&&a===q.correct?'correct':a===wrongChoice?'wrong':''}" data-action="answer" data-value="${esc(a)}" ${q.finished||a===wrongChoice?'disabled':''}>${q.type==='en-image'?`<span style="font-size:44px">${esc(PIC[a]||'❓')}</span>`:esc(a)}</button>`).join('')}</div>`}
+const milestone=q.finished&&(game.index+1)%5===0&&p.settings.celebrations?`<div class="milestone">${esc(p.avatar)} 🎊 Brawo! ${game.index+1} z ${game.questions.length} pytań!</div>`:'';const status=q.finished?(feedback?.success?`<div class="message good">${esc(feedback.text)}<br>+${feedback.points} pkt ${feedback.sticker||'🌟'}</div>`:`<div class="message bad">${esc(feedback?.text||'Poznaj prawidłową odpowiedź!')}<br>Poprawnie: ${q.topicId||q.contextId?esc(q.correct):`${esc(w.en)} — ${esc(w.pl)}`}</div>`):(q.attempts?'<div class="message bad">'+esc(feedback?.text||'Spróbuj jeszcze raz!')+'</div>':'');layout(`<div class="game-shell"><div class="game-top"><span class="pill">${esc(p.avatar)} ${esc(p.name)}</span><span class="pill">⭐ ${game.points} pkt</span><button class="button secondary sm" data-action="leave">✕ Zapisz i wyjdź</button></div><div class="game-panel" style="margin-top:15px"><div class="game-top"><b>${esc(name)}</b><span class="pill">Pytanie ${game.index+1}/${game.questions.length}</span></div><div class="bar"><span style="width:${(game.index+1)/game.questions.length*100}%"></span></div><div class="owl-comment" aria-live="polite">🦉 ${esc(q.finished?(feedback?.success?owlComment('success'):owlComment('mistake')):q.attempts?owlComment('mistake'):'Jestem obok, jeśli potrzebujesz pomocy!')}</div><div class="rpg-mini-controls"><b>🎒 Plecak ${totalItems(p)}/6</b> ${RPG_ITEMS.map(it=>`<button class="button secondary sm" data-action="use-item" data-item="${it.id}" title="${esc(it.description)}" ${game.usedItem||!itemCount(p,it.id)||!eligibleItem(q,it.id)?'disabled':''}>${it.emoji} ×${itemCount(p,it.id)}</button>`).join('')}</div>${q.potionMessage?`<div class="notice">🧪 ${esc(q.potionMessage)}</div>`:''}<div class="game-top"><span class="muted small">${q.attempts===0?'💜💜 2 próby':q.attempts===1?(q.extraAttempt?'💜💜 2 próby':'💜 1 próba'):q.extraAttempt&&q.attempts===2?'💜 1 próba':'Odpowiedź zakończona'}</span><button class="button secondary sm" data-action="hint" ${q.finished||(q.type==='sentence-order'?(q.sentenceHintCount||0)>=3:q.usedHint||game.hints===0)?'disabled':''}>💡 ${q.type==='sentence-order'?'Wstaw słowo ('+(3-(q.sentenceHintCount||0))+')':'Podpowiedź ('+game.hints+')'}</button></div>${q.usedHint&&q.type!=='sentence-order'?`<div class="notice">💡 ${esc(q.hint)}</div>`:''}<div class="question"><div class="kicker">${esc(q.topicId?'Misja gramatyczna':q.contextId?'Dialog lub czytanka':(['en-pl','listen','image-en'].includes(q.type)?'Rozpoznawanie':'Misja słówek'))}</div><h1>${esc(q.prompt)}</h1>${display}${translation}${q.topicId?`<div class="grammar-explain-box"><button class="button secondary sm" data-action="grammar-explain" aria-expanded="${!!q.explanationOpen}" ${q.finished?'disabled':''}>🦉 ${q.explanationOpen?'Schowaj wyjaśnienie':'Sówka, wytłumacz mi!'}</button>${q.explanationOpen?`<div class="grammar-lesson" role="note"><b>🦉 Mała lekcja</b><p>${esc(grammarLesson(q)[0])}</p><p><strong>Przykład:</strong> ${esc(grammarLesson(q)[1])}</p><p>Spróbuj teraz samodzielnie!</p></div>`:''}</div>`:''}${q.topicId?'':q.type==='context-listen'?`<div class="pronunciation"><button class="button secondary speak-btn" data-action="speak-context">🔊 Odtwórz dialog</button></div>`:q.contextId?'':`<div class="pronunciation"><button class="button secondary speak-btn" data-action="speak">🔊 Odtwórz wymowę</button></div>`}</div>${!q.topicId&&!q.contextId?`<div class="teacher-assist"><button class="button secondary sm" data-action="teach-word" ${q.finished?'disabled':''}>🦉 Nie znam tego słówka</button>${q.learningMode?`<div class="owl-comment"><b>🦉 Poznajmy razem:</b> ${esc(w.en)} = ${esc(w.pl)}. Możesz jeszcze raz posłuchać i wybrać odpowiedź. Nie tracisz próby.</div>`:''}</div>`:''}${answers}${status}${q.finished&&q.type==='context-listen'?`<div class="context-story"><b>Tekst rozmowy:</b><br>${esc(q.audioText).replaceAll('\n','<br>')}</div>`:''}${milestone}${q.finished?`<div class="actions" style="justify-content:center"><button class="button" data-action="next">${game.index===game.questions.length-1?'🏆 Zobacz wynik':'Następne pytanie →'}</button></div>`:''}</div></div>`)}
 function speak(w,rate=.78){if(!('speechSynthesis' in window))return notify('Brak dostępnego lektora');speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w.en);u.lang='en-GB';u.rate=rate;speechSynthesis.speak(u)}
 function hint(){const q=current();if(!q||q.finished)return;if(q.type==='sentence-order'){if(fillSentenceHint(q)){persist();renderGame()}return}if(q.usedHint||game.hints<1)return;q.usedHint=true;game.hints--;if(q.type==='context-listen'){q.hint='Odtwórz dialog jeszcze raz, wolniej';speakContext(q,.62)}else if(q.contextId){q.hint='Przeczytaj uważnie tekst i odpowiedz na pytanie'}else if(q.type==='grammar-type'){q.hint='Pierwsza litera odpowiedzi: '+q.correct[0]}else if(q.type==='type-en'){q.hint='Pierwsze dwie litery: '+q.correct.slice(0,2).toUpperCase()}else if(q.type==='spot-typo'){q.hint='Błąd jest w słowie, które ma '+q.correct.length+' liter'}else if(q.type==='listen'){q.hint='Posłuchaj słowa wypowiedzianego wolniej';const w=vocab.find(x=>x.id===q.wordId);if(w)speak(w,.55)}else if(q.type==='order'){q.hint='Pierwsza litera to '+q.correct[0];if(!q.fixedPrefix){const index=q.options.indexOf(q.correct[0]);if(index>=0&&!sequence.includes(index)){sequence.push(index);composing=sequence.map(i=>q.options[i]).join('')}}}else if(q.type==='missing'){q.hint='Pozostawiono tylko dwie możliwe litery';q.hiddenOptions=q.options.filter(o=>o!==q.correct).slice(0,2)}else{q.hint='Usunięto dwie błędne odpowiedzi';q.hiddenOptions=q.options.filter(o=>o!==q.correct).slice(0,2)}persist();renderGame()}
 function mark(answer){const q=current();if(!q||q.finished)return;const normalize=normalizeEnglish;const ok=normalizeEnglish(answer)===normalizeEnglish(q.correct);q.attempts++;if(ok||q.attempts===(q.extraAttempt?3:2)){q.finished=true;const points=ok?(q.usedHint?3:q.attempts===1?10:5):0;game.points+=points;if(ok){game.correct++;if(q.usedHint||q.explanationUsed)game.withHint++;else if(q.attempts===1)game.first++;else game.second++}const sticker=ok?rand(STICKERS):'';feedback={success:ok,points,text:ok?owlComment('success')+' '+pickComment(PRAISE,person()):owlComment('mistake')+' '+pickComment(FAIL,person()),sticker};game.answers.push({wordId:q.wordId,topicId:q.topicId||null,exerciseId:q.exerciseId||null,contextId:q.contextId||null,type:q.type,correct:ok,attempts:q.attempts,usedHint:q.usedHint,explanationUsed:!!q.explanationUsed,sentenceHints:q.sentenceHintCount||0,points});wrongChoice='';sequence=[];composing='';if(q.type==='listen'||q.type==='context-listen')try{speechSynthesis.cancel()}catch{}}else{feedback={text:owlComment('mistake')+' '+pickComment(AGAIN,person())};wrongChoice=answer;sequence=[];composing=''}persist();renderGame()}
@@ -573,7 +778,7 @@ async function checkUpdates(){
   if(box){const btn=document.createElement('button');btn.className='button sm';btn.textContent='🔄 Odśwież';btn.onclick=()=>location.reload();box.append(btn);}
  }catch(e){if(box)box.textContent='Nie można sprawdzić aktualizacji. Sprawdź połączenie z internetem.'}
 }
-function handle(action,el){const p=person();if(action==='recovery-export'){exportRecovery();return}if(action==='recovery-import'){document.querySelector('#recovery-file')?.click();return}if(action==='recovery-reset'){resetRecovery();return}if(storageRecovery)return;if(action==='profiles'){screen='profiles';game=null;render();return}if(action==='new'){screen='new';renderNew();return}if(action==='avatar'){selectedAvatar=el.dataset.avatar;document.querySelectorAll('.avatar').forEach(b=>b.classList.toggle('selected',b.dataset.avatar===selectedAvatar));return}if(action==='create'){const name=document.querySelector('#player-name')?.value.trim(),grade=Number(document.querySelector('#player-grade')?.value);if(!name)return notify('Wpisz imię lub pseudonim');if(name.length>24)return notify('Imię jest za długie');const n={id:uuid(),name,avatar:selectedAvatar,grade,points:0,missions:[],stickers:[],rewardDays:[],wordStats:{},currentMission:null,lastReward:null,progressionVersion:2,worldProgress:{},settings:{...DEFAULT_SETTINGS},grammarPlan:{},grammarStats:{},grammarExerciseStats:{},contextStats:{},inventory:{},lootDays:[],taughtTopics:{},introducedWords:{},storyProgress:{},miniTopics:[],learningJournal:[],skillBadges:[],rewardWorlds:[],rescuedCharacters:[]};db.profiles.push(n);db.activeId=n.id;save();screen='expeditions';render();return}if(action==='choose-profile'){db.activeId=el.dataset.id;game=db.profiles.find(x=>x.id===db.activeId)?.currentMission||null;save();screen='expeditions';render();return}if(action==='home'||action==='expeditions'){game=null;screen='expeditions';render();return}if(action==='expedition'){const e=EXPEDITIONS.find(x=>x.id===el.dataset.expedition);if(!e||!expeditionReady(p,e))return;p.selectedExpedition=e.id;save();screen='home';render();return}if(action==='rank'||action==='album'||action==='parent'||action==='training'||action==='bag'||action==='journal'||action==='plan'){screen=action;game=null;render();return}if(action==='story-next'){nextStory();return}if(action==='story-word'){discoverStoryWord(el.dataset.word);return}if(action==='story-repeat-words'){storyFor(p,storyWorld).step=1;save();renderStory();return}if(action==='story-replay'){openStory(el.dataset.world,true);return}if(action==='story-start-mission'){newMission(storyWorld);return}if(action==='puzzle-open'){openPuzzle(el.dataset.kind);return}if(action==='puzzle-back'){screen='story';puzzleState=null;renderStory();return}if(action==='puzzle-cell'){puzzleCell(Number(el.dataset.i));return}if(action==='cross-select'){if(puzzleState?.kind==='cross'){puzzleState.active=el.dataset.word;puzzleState.revealed=0;puzzleState.message='';renderPuzzle()}return}if(action==='cross-check'){crossCheck(document.querySelector('#cross-answer')?.value||'');return}if(action==='puzzle-hint'){puzzleHint();return}if(action==='puzzle-item'){puzzleItem(el.dataset.item);return}if(action==='mini-lesson'){screen='plan';render();return}if(action==='recommended-lesson'||action==='lesson-topic'){startMiniLesson(el.dataset.topic);return}if(action==='intro-done'){finishIntroLesson();return}if(action==='use-item'){useItem(el.dataset.item);return}if(action==='mixed'){newMission('mixed');return}if(action==='quick'){newMission('quick');return}if(action==='focus'){newMission('focus');return}if(action==='world'){const id=el.dataset.world;if(WORLD.findIndex(w=>w.id===id)>unlocked(p))return;const expedition=EXPEDITIONS.find(e=>e.worldIds.includes(id));if(!expedition||!expeditionReady(p,expedition))return;if(stageFor(p,id)===0&&!storyFor(p,id).introDone){openStory(id);return}newMission(id);return}if(action==='resume'){game=p.currentMission;feedback=null;wrongChoice='';sequence=[];composing='';if(!game)return notify('Nie ma zapisanej misji');const q=current();if(q?.finished){const a=game.answers[game.answers.length-1];feedback={success:a?.correct,points:a?.points,text:a?.correct?'Brawo!':'Zobacz prawidłową odpowiedź!',sticker:'🌟'}}screen='game';render();return}if(action==='leave'){persist();game=null;screen='home';render();return}if(action==='hint'){hint();return}if(action==='grammar-explain'){toggleGrammarExplanation();return}if(action==='speak-context'){const q=current();if(q?.type==='context-listen')speakContext(q);return}if(action==='speak'){if(current()?.topicId||current()?.contextId)return;const w=vocab.find(x=>x.id===current().wordId);if(w)speak(w);return}if(action==='speak-word'){const w=vocab.find(x=>x.id===el.dataset.word);if(w)speak(w);return}if(action==='answer'){mark(el.dataset.value);return}if(action==='check-typed'){const input=document.querySelector('#typed-word');const value=input?.value||'';if(!value.trim())return notify('Wpisz słowo, zanim sprawdzisz');mark(value);return}if(action==='word-token'){const q=current();if(!q||q.type!=='sentence-order'||q.finished)return;if(sentenceSelect(q,Number(el.dataset.i))){persist();renderGame()}return}if(action==='check-sentence'){const q=current();if(!q||q.type!=='sentence-order')return;const slots=sentenceSlots(q);if(slots.some(v=>v===null))return notify('Ułóż całe zdanie');mark(slots.map(i=>q.options[i]).join(' '));return}if(action==='letter'){const i=Number(el.dataset.i);if(sequence.includes(i))return;sequence.push(i);composing=sequence.map(i=>current().options[i]).join('');renderGame();return}if(action==='clear-letters'){if(current()?.type==='sentence-order'){clearSentenceChoices(current());persist()}else{sequence=[];composing=''}renderGame();return}if(action==='check-letters'){if(sequence.length!==current().options.length)return notify('Ułóż najpierw wszystkie litery');mark((current().fixedPrefix||'')+composing);return}if(action==='next'){if(!current().finished)return;if(game.index===game.questions.length-1){finishMission();return}game.index++;feedback=null;wrongChoice='';sequence=[];composing='';persist();renderGame();return}if(action==='check-update'){checkUpdates();return}if(action==='export'){exportData();return}if(action==='import'){document.querySelector('#import-file')?.click();return}if(action==='save-grammar'){p.grammarPlan||={};document.querySelectorAll('.grammar-select').forEach(x=>{if(GRAMMAR.some(t=>t[0]===x.dataset.topic)&&GRAMMAR_STATES.includes(x.value))p.grammarPlan[x.dataset.topic]=x.value});save();notify('Program nauki zapisany');return}if(action==='save-settings'){p.settings={difficulty:document.querySelector('#difficulty-edit').value,largeText:document.querySelector('#large-text').checked,reducedMotion:document.querySelector('#reduced-motion').checked,celebrations:document.querySelector('#celebrations').checked,threeChoices:document.querySelector('#three-choices').checked};applySettings();save();notify('Zapisano ustawienia');return}if(action==='grade-change'){p.grade=Number(document.querySelector('#grade-edit').value);save();notify('Poziom zmieniony');return}if(action==='delete-profile'){if(!confirm(`Na pewno usunąć profil ${p.name} wraz z wynikami?`))return;db.profiles=db.profiles.filter(x=>x.id!==p.id);db.activeId=db.profiles[0]?.id||null;game=null;save();screen='profiles';render()}}
+function handle(action,el){const p=person();if(action==='recovery-export'){exportRecovery();return}if(action==='recovery-import'){document.querySelector('#recovery-file')?.click();return}if(action==='recovery-reset'){resetRecovery();return}if(storageRecovery)return;if(action==='profiles'){screen='profiles';game=null;render();return}if(action==='new'){screen='new';renderNew();return}if(action==='avatar'){selectedAvatar=el.dataset.avatar;document.querySelectorAll('.avatar').forEach(b=>b.classList.toggle('selected',b.dataset.avatar===selectedAvatar));return}if(action==='create'){const name=document.querySelector('#player-name')?.value.trim(),grade=Number(document.querySelector('#player-grade')?.value);if(!name)return notify('Wpisz imię lub pseudonim');if(name.length>24)return notify('Imię jest za długie');const n={id:uuid(),name,avatar:selectedAvatar,grade,points:0,missions:[],stickers:[],rewardDays:[],wordStats:{},currentMission:null,lastReward:null,progressionVersion:2,worldProgress:{},settings:{...DEFAULT_SETTINGS},grammarPlan:{},grammarStats:{},grammarExerciseStats:{},contextStats:{},inventory:{},lootDays:[],taughtTopics:{},introducedWords:{},storyProgress:{},miniTopics:[],learningJournal:[],skillBadges:[],rewardWorlds:[],rescuedCharacters:[]};db.profiles.push(n);db.activeId=n.id;save();screen='expeditions';render();return}if(action==='choose-profile'){db.activeId=el.dataset.id;game=db.profiles.find(x=>x.id===db.activeId)?.currentMission||null;save();screen='expeditions';render();return}if(action==='home'||action==='expeditions'){game=null;screen='expeditions';render();return}if(action==='expedition'){const e=EXPEDITIONS.find(x=>x.id===el.dataset.expedition);if(!e||!expeditionReady(p,e))return;p.selectedExpedition=e.id;save();screen='home';render();return}if(action==='rank'||action==='album'||action==='parent'||action==='training'||action==='bag'||action==='journal'||action==='plan'){screen=action;game=null;render();return}if(action==='story-next'){nextStory();return}if(action==='story-word'){discoverStoryWord(el.dataset.word);return}if(action==='story-repeat-words'){storyFor(p,storyWorld).step=1;save();renderStory();return}if(action==='story-replay'){openStory(el.dataset.world,true);return}if(action==='story-start-mission'){newMission(storyWorld);return}if(action==='puzzle-open'){openPuzzle(el.dataset.kind);return}if(action==='puzzle-back'){screen='story';puzzleState=null;renderStory();return}if(action==='puzzle-cell'){puzzleCell(Number(el.dataset.i));return}if(action==='cross-select'){if(puzzleState?.kind==='cross'){puzzleState.active=el.dataset.word;puzzleState.revealed=0;puzzleState.message='';renderPuzzle()}return}if(action==='cross-check'){crossCheck(document.querySelector('#cross-answer')?.value||'');return}if(action==='puzzle-hint'){puzzleHint();return}if(action==='puzzle-item'){puzzleItem(el.dataset.item);return}if(action==='mini-lesson'){screen='plan';render();return}if(action==='recommended-lesson'||action==='lesson-topic'){startMiniLesson(el.dataset.topic);return}if(action==='intro-done'){finishIntroLesson();return}if(action==='use-item'){useItem(el.dataset.item);return}if(action==='mixed'){newMission('mixed');return}if(action==='quick'){newMission('quick');return}if(action==='focus'){newMission('focus');return}if(action==='world'){const id=el.dataset.world;if(WORLD.findIndex(w=>w.id===id)>unlocked(p))return;const expedition=EXPEDITIONS.find(e=>e.worldIds.includes(id));if(!expedition||!expeditionReady(p,expedition))return;if(stageFor(p,id)===0&&!storyFor(p,id).introDone){openStory(id);return}newMission(id);return}if(action==='resume'){game=p.currentMission;feedback=null;wrongChoice='';sequence=[];composing='';if(!game)return notify('Nie ma zapisanej misji');const q=current();if(q?.finished){const a=game.answers[game.answers.length-1];feedback={success:a?.correct,points:a?.points,text:a?.correct?'Brawo!':'Zobacz prawidłową odpowiedź!',sticker:'🌟'}}screen='game';render();return}if(action==='leave'){persist();game=null;screen='home';render();return}if(action==='teach-word'){teachUnknownWord();return}if(action==='hint'){hint();return}if(action==='grammar-explain'){toggleGrammarExplanation();return}if(action==='speak-context'){const q=current();if(q?.type==='context-listen')speakContext(q);return}if(action==='speak'){if(current()?.topicId||current()?.contextId)return;const w=vocab.find(x=>x.id===current().wordId);if(w)speak(w);return}if(action==='speak-word'){const w=vocab.find(x=>x.id===el.dataset.word);if(w)speak(w);return}if(action==='answer'){mark(el.dataset.value);return}if(action==='check-typed'){const input=document.querySelector('#typed-word');const value=input?.value||'';if(!value.trim())return notify('Wpisz słowo, zanim sprawdzisz');mark(value);return}if(action==='word-token'){const q=current();if(!q||q.type!=='sentence-order'||q.finished)return;if(sentenceSelect(q,Number(el.dataset.i))){persist();renderGame()}return}if(action==='check-sentence'){const q=current();if(!q||q.type!=='sentence-order')return;const slots=sentenceSlots(q);if(slots.some(v=>v===null))return notify('Ułóż całe zdanie');mark(slots.map(i=>q.options[i]).join(' '));return}if(action==='letter'){const i=Number(el.dataset.i);if(sequence.includes(i))return;sequence.push(i);composing=sequence.map(i=>current().options[i]).join('');renderGame();return}if(action==='clear-letters'){if(current()?.type==='sentence-order'){clearSentenceChoices(current());persist()}else{sequence=[];composing=''}renderGame();return}if(action==='check-letters'){if(sequence.length!==current().options.length)return notify('Ułóż najpierw wszystkie litery');mark((current().fixedPrefix||'')+composing);return}if(action==='next'){if(!current().finished)return;if(game.index===game.questions.length-1){finishMission();return}game.index++;feedback=null;wrongChoice='';sequence=[];composing='';persist();renderGame();return}if(action==='check-update'){checkUpdates();return}if(action==='export'){exportData();return}if(action==='import'){document.querySelector('#import-file')?.click();return}if(action==='save-grammar'){p.grammarPlan||={};document.querySelectorAll('.grammar-select').forEach(x=>{if(GRAMMAR.some(t=>t[0]===x.dataset.topic)&&GRAMMAR_STATES.includes(x.value))p.grammarPlan[x.dataset.topic]=x.value});save();notify('Program nauki zapisany');return}if(action==='save-settings'){p.settings={difficulty:document.querySelector('#difficulty-edit').value,largeText:document.querySelector('#large-text').checked,reducedMotion:document.querySelector('#reduced-motion').checked,celebrations:document.querySelector('#celebrations').checked,threeChoices:document.querySelector('#three-choices').checked};applySettings();save();notify('Zapisano ustawienia');return}if(action==='grade-change'){p.grade=Number(document.querySelector('#grade-edit').value);save();notify('Poziom zmieniony');return}if(action==='delete-profile'){if(!confirm(`Na pewno usunąć profil ${p.name} wraz z wynikami?`))return;db.profiles=db.profiles.filter(x=>x.id!==p.id);db.activeId=db.profiles[0]?.id||null;game=null;save();screen='profiles';render()}}
 app.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.disabled)return;handle(el.dataset.action,el)});
 app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='typed-word'){e.preventDefault();handle('check-typed',e.target)}});
 app.addEventListener('change',e=>{if(['import-file','recovery-file'].includes(e.target.id)&&e.target.files[0])importData(e.target.files[0])});
