@@ -192,3 +192,13 @@ Każda kraina ma cztery etapy: Odkrywca (18/25), Ekspert (21/25), Mistrz Krainy 
 ### Testy regresyjne (Node.js 22)
 
 Uruchom lokalnie: `node --test tests/*.test.cjs`. Workflow GitHub Actions uruchamia testy dla zmian w `main` i pull requestów. **Uwaga:** automatyczna publikacja GitHub Pages może nadal działać niezależnie od wyniku testów; jej zablokowanie wymaga osobnych ustawień ochrony gałęzi lub procesu wdrożenia.
+
+
+## v2.7.0 — Opowieści Zaginionych Bohaterów i nauka bez frustracji
+- Każda z 16 krain ma interaktywny prolog: spotkanie z bohaterem, sześć słówek i tajemnicze zniknięcie przewodnika. Fabularne wskazówki pojawiają się przy zaliczaniu etapów.
+- Dwie dobrowolne zagadki ze słówek poznanych w prologu: wykreślanka i krzyżówka. Darmowe podpowiedzi Sówki; jednorazowe Kryształ Odkrywcy i Pióro Sówki odblokowują dodatkową wskazówkę. Zagadki nie dają dodatkowych minut tabletu.
+- Bezpłatne „🦉 Nie znam tego słówka” pokazuje angielski zapis i polskie znaczenie, bez odejmowania prób. Trudne wpisywanie zmienia się w prostszy wybór. Wsparcie nie liczy się do samodzielnych wyników.
+- Nowe słówka otrzymują przede wszystkim zadania rozpoznawania, zanim pojawi się dyktando i samodzielna pisownia.
+- Polskie znaczenia wszystkich 171 zdań do rozsypanek. Stopniowane wsparcie szyku: gotowe słowa, glosariusz zaimków, a potem samodzielność.
+- Stare profile i rozpoczęte misje są zachowane. Dodano możliwość resetu samych ustawień bez usuwania postępów.
+- Testy regresyjne rozszerzone o scenariusze historii, zagadek, ekwipunku i wspomagania nauki.

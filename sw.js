@@ -1,4 +1,4 @@
-const CACHE='english-adventure-v2.6.1-20261205';
+const CACHE='english-adventure-v2.7.0-20261205';
 const PREFIX='english-adventure-';
 const ASSETS=['./','./index.html','./style.css','./app.js','./vocabulary.json','./content/worlds.json','./content/expeditions.json','./content/grammar.json','./content/grammar-exercises.json','./content/context-exercises.json','./content/modules.json','./manifest.webmanifest','./version.json','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()))});
